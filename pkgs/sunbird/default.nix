@@ -54,8 +54,6 @@ stdenvNoCC.mkDerivation {
       shift
     done
 
-    # A second Discord hands off to the running one and exits, so restart one
-    # running without Sunbird before launching with LD_PRELOAD.
     pids=""
     sunbird_loaded=""
     for p in /proc/[0-9]*; do
@@ -91,6 +89,6 @@ stdenvNoCC.mkDerivation {
     description = "Sunbird plugin loader and access gate patcher for Discord Phoenix";
     homepage = "https://sunbird.tools";
     mainProgram = "sunbird";
-    platforms = ["x86_64-linux"];
+    platforms = [ "x86_64-linux" ];
   };
 }
