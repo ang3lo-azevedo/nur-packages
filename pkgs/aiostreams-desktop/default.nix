@@ -42,6 +42,7 @@ stdenv.mkDerivation {
 
   unpackPhase = ''
     ostree init --repo=repo --mode=bare-user-only
+    ostree config --repo=repo set core.min-free-space-percent 0
     flatpak build-import-bundle repo $src
     ostree checkout --repo=repo app/io.github.viren070.aiostreams/x86_64/master extracted
   '';
