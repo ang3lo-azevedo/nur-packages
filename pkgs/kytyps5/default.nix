@@ -140,7 +140,7 @@ stdenv.mkDerivation {
       --set-default MESA_VK_DEVICE_SELECT "1002:7590" \
       --set-default DRI_PRIME "1"
 
-    makeWrapper $out/opt/kyty_emulator $out/bin/kyty_emulator \
+    makeWrapper $out/opt/kytyps5/kyty_emulator $out/bin/kyty_emulator \
       --prefix LD_LIBRARY_PATH : "${lib.makeLibraryPath runtimeLibs}" \
       --set-default MESA_VK_DEVICE_SELECT "1002:7590" \
       --set-default DRI_PRIME "1"
