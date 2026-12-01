@@ -6,11 +6,11 @@
 }:
 let
   pname = "eglantine";
-  version = "daily-20261129";
+  version = "daily-20261130";
 
   src = fetchurl {
     url = "https://github.com/Djihads80/Eglantine/releases/download/${version}/eglantine-linux-x86_64-pgo.AppImage";
-    hash = "sha256-aSHMgU2icvcuikpNF1ezfsthxhYnoiu4XFTynzjYHHw=";
+    hash = "sha256-48IZPHCcCw+nJuoveQQIMnLyyqyBHq24iCInAnF26xE=";
   };
 
   contents = appimageTools.extract { inherit pname version src; };
