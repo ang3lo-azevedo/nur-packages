@@ -6,11 +6,11 @@
 }:
 let
   pname = "lichii";
-  version = "build-410";
+  version = "build-453";
 
   src = fetchurl {
     url = "https://github.com/zortos293/Lichii/releases/download/${version}/lichii-linux-x86_64-pgo.AppImage";
-    hash = "sha256-HQAUyFh1nccKu1XL0UCf0X0JwJFDA+YTjvHq65lJgYU=";
+    hash = "sha256-F2pyCTit3wxrUkcyoEqg8fFxJlx31uCVDWlxCl36S4g=";
   };
 
   contents = appimageTools.extract { inherit pname version src; };
