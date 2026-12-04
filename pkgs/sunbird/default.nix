@@ -8,11 +8,11 @@
 }:
 stdenvNoCC.mkDerivation {
   pname = "sunbird";
-  version = "2026.11.30.1711-a501a6b";
+  version = "2026.12.04.1513-0b59132";
 
   src = fetchurl {
     url = "https://assets.sunbird.tools/plugins/libphoenix-linux-x86_64.so";
-    hash = "sha256-qkR8hyVvsokhC6kOocCIrt2gjeI+PyGR/EGU33TWDFQ=";
+    hash = "sha256-KReLRl4Wh7guOS4k55aj1KzRY+5w5aQkiVpX+D57EqU=";
   };
 
   dontUnpack = true;
