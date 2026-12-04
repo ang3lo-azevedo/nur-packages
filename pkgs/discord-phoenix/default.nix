@@ -4,11 +4,11 @@
 }:
 let
   pname = "discord-phoenix";
-  version = "gbd95647";
+  version = "gef01fa9";
 
   src = fetchurl {
-    url = "https://dl.redeem.saarland/desktop/gbd95647/linux-x64.AppImage";
-    hash = "sha256-jEy1dz406NXFEW2OghzMUebBl4Y2cE8hQ2AGNhQrBZw=";
+    url = "https://dl.redeem.saarland/desktop/gef01fa9/linux-x64.AppImage";
+    hash = "sha256-fnaAoyiDIgMgkk+hsIZiS0HeIwP44hjSH4ZyP8kW01k=";
   };
 
   contents = appimageTools.extract { inherit pname version src; };
