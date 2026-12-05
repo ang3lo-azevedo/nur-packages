@@ -8,11 +8,11 @@
 }:
 stdenvNoCC.mkDerivation {
   pname = "sunbird";
-  version = "2026.12.04.1513-0b59132";
+  version = "2026.12.04.2002-49ae9ed";
 
   src = fetchurl {
     url = "https://assets.sunbird.tools/plugins/libphoenix-linux-x86_64.so";
-    hash = "sha256-KReLRl4Wh7guOS4k55aj1KzRY+5w5aQkiVpX+D57EqU=";
+    hash = "sha256-QCCnnICezAJvqhYnePQAVzV3ejwpVBQAwBF2z6Up7Ls=";
   };
 
   dontUnpack = true;
@@ -89,6 +89,6 @@ stdenvNoCC.mkDerivation {
     description = "Sunbird plugin loader and access gate patcher for Discord Phoenix";
     homepage = "https://sunbird.tools";
     mainProgram = "sunbird";
-    platforms = [ "x86_64-linux" ];
+    platforms = ["x86_64-linux"];
   };
 }
