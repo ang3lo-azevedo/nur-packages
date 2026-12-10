@@ -6,24 +6,6 @@
   dockerTools,
 }:
 {
-  VIctory-fxceless = {
-    pname = "VIctory-fxceless";
-    version = "6b3ce6ce54288df514585caa6880f91468c8bc54";
-    src = fetchFromGitHub {
-      owner = "fxceless";
-      repo = "victory-fork";
-      rev = "6b3ce6ce54288df514585caa6880f91468c8bc54";
-      fetchSubmodules = false;
-      sha256 = "sha256-4SN9RgmO4pOq7+FpTV0OFg9ygXhATASqj10FcVu5CHI=";
-    };
-    cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-4SN9RgmO4pOq7+FpTV0OFg9ygXhATASqj10FcVu5CHI=/Cargo.lock";
-      outputHashes = {
-        
-      };
-    };
-    date = "2026-11-27";
-  };
   aiostreams-desktop = {
     pname = "aiostreams-desktop";
     version = "0.25.0";
@@ -106,6 +88,14 @@
     src = fetchurl {
       url = "https://github.com/archimatetool/archi.io/releases/latest/download/Archi-Linux64-5.11.0.tgz";
       sha256 = "sha256-oT9PBYwW2GU8EwehRbnda93UImq8lS9YxYbEbWHbIZ4=";
+    };
+  };
+  aurora = {
+    pname = "aurora";
+    version = "4.1.0";
+    src = fetchurl {
+      url = "https://github.com/nessli420/aurora/releases/download/V4.1.0/aurora-deb.zip";
+      sha256 = "sha256-g+ewawwjHfzQGVq7OLH9vpY/Y3Z5IYs7tm7Pgg3r/kM=";
     };
   };
   autodesk-fusion = {
@@ -396,6 +386,25 @@
     src = fetchurl {
       url = "https://raw.githubusercontent.com/KytyPS5/KytyPS5/KytyPS5-2026-11-26-b3d8c04/src/launcher/icons/kyty.svg";
       sha256 = "sha256-M8Iia2u2U3bT7aN/YkpTmmy6nTlj/tPXEPz21+zA1+A=";
+    };
+  };
+  larp = {
+    pname = "larp";
+    version = "v1.3.1-linux-rc.4";
+    src = fetchgit {
+      url = "https://git.larpcity.xyz/larpcity/larp.git";
+      rev = "v1.3.1-linux-rc.4";
+      fetchSubmodules = false;
+      deepClone = false;
+      leaveDotGit = false;
+      sparseCheckout = [ ];
+      sha256 = "sha256-UjUzz/HR15C8oAT7YaSr0UFP7ubm6OhhSnN4fZ3u29I=";
+    };
+    cargoLock."Cargo.lock" = {
+      lockFile = ./. + "/sha256-UjUzz_HR15C8oAT7YaSr0UFP7ubm6OhhSnN4fZ3u29I=/Cargo.lock";
+      outputHashes = {
+        
+      };
     };
   };
   lava = {

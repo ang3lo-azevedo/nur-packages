@@ -3,7 +3,7 @@
   nixosModules = import ./nixos-modules;
   overlays = import ./overlays;
 
-  VIctory-fxceless = pkgs.callPackage ./pkgs/VIctory-fxceless {};
+  larp = pkgs.callPackage ./pkgs/larp {};
   aiostreams-desktop = pkgs.callPackage ./pkgs/aiostreams-desktop {};
   aleapp = pkgs.callPackage ./pkgs/aleapp {
     bencoding = pkgs.callPackage ./pkgs/bencoding {};
@@ -25,6 +25,7 @@
   apk-mitm = pkgs.callPackage ./pkgs/apk-mitm {};
   archi = pkgs.callPackage ./pkgs/archi {};
   astc-decomp-faster = pkgs.callPackage ./pkgs/astc-decomp-faster {};
+  aurora = pkgs.callPackage ./pkgs/aurora {};
   bloodhound-quickwin = pkgs.callPackage ./pkgs/bloodhound-quickwin {
     py2neo = pkgs.callPackage ./pkgs/py2neo {
       interchange = pkgs.callPackage ./pkgs/interchange {};

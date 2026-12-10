@@ -1,30 +1,4 @@
 {
-    "VIctory-fxceless": {
-        "cargoLock": {
-            "Cargo.lock": [
-                "sha256-4SN9RgmO4pOq7+FpTV0OFg9ygXhATASqj10FcVu5CHI=/Cargo.lock",
-                {}
-            ]
-        },
-        "date": "2026-11-27",
-        "extract": null,
-        "name": "VIctory-fxceless",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "deepClone": false,
-            "fetchSubmodules": false,
-            "leaveDotGit": false,
-            "name": null,
-            "owner": "fxceless",
-            "repo": "victory-fork",
-            "rev": "6b3ce6ce54288df514585caa6880f91468c8bc54",
-            "sha256": "sha256-4SN9RgmO4pOq7+FpTV0OFg9ygXhATASqj10FcVu5CHI=",
-            "sparseCheckout": [],
-            "type": "github"
-        },
-        "version": "6b3ce6ce54288df514585caa6880f91468c8bc54"
-    },
     "aiostreams-desktop": {
         "cargoLock": null,
         "date": null,
@@ -183,6 +157,21 @@
             "url": "https://github.com/archimatetool/archi.io/releases/latest/download/Archi-Linux64-5.11.0.tgz"
         },
         "version": "5.11.0"
+    },
+    "aurora": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "aurora",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-g+ewawwjHfzQGVq7OLH9vpY/Y3Z5IYs7tm7Pgg3r/kM=",
+            "type": "url",
+            "url": "https://github.com/nessli420/aurora/releases/download/V4.1.0/aurora-deb.zip"
+        },
+        "version": "4.1.0"
     },
     "autodesk-fusion": {
         "cargoLock": null,
@@ -702,6 +691,31 @@
             "url": "https://raw.githubusercontent.com/KytyPS5/KytyPS5/KytyPS5-2026-11-26-b3d8c04/src/launcher/icons/kyty.svg"
         },
         "version": "KytyPS5-2026-11-26-b3d8c04"
+    },
+    "larp": {
+        "cargoLock": {
+            "Cargo.lock": [
+                "sha256-UjUzz_HR15C8oAT7YaSr0UFP7ubm6OhhSnN4fZ3u29I=/Cargo.lock",
+                {}
+            ]
+        },
+        "date": null,
+        "extract": null,
+        "name": "larp",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "rev": "v1.3.1-linux-rc.4",
+            "sha256": "sha256-UjUzz/HR15C8oAT7YaSr0UFP7ubm6OhhSnN4fZ3u29I=",
+            "sparseCheckout": [],
+            "type": "git",
+            "url": "https://git.larpcity.xyz/larpcity/larp.git"
+        },
+        "version": "v1.3.1-linux-rc.4"
     },
     "lava": {
         "cargoLock": null,
