@@ -374,8 +374,8 @@ src.github_use_latest_release = true
 src.prefix = "V"
 fetch.url = "https://github.com/nessli420/aurora/releases/download/V$ver/aurora-deb.zip"
 
-# larp: only the *-linux tags have the Linux fixes
+# larp: pinned, rc.4 runs ~30% slower than rc.3 here
 [larp]
-src.cmd = "git ls-remote --tags --refs https://git.larpcity.xyz/larpcity/larp.git 'v*-linux*' | sed 's|.*refs/tags/||' | sort -V | tail -n 1"
+src.manual = "v1.3.1-linux-rc.3"
 fetch.git = "https://git.larpcity.xyz/larpcity/larp.git"
 cargo_lock = ["Cargo.lock"]

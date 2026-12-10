@@ -695,7 +695,7 @@
     "larp": {
         "cargoLock": {
             "Cargo.lock": [
-                "sha256-UjUzz_HR15C8oAT7YaSr0UFP7ubm6OhhSnN4fZ3u29I=/Cargo.lock",
+                "sha256-6U56dO3kZAcT9PBKJ_byqUPiBdrvBhdnjV0Ns+f0o8M=/Cargo.lock",
                 {}
             ]
         },
@@ -709,13 +709,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "v1.3.1-linux-rc.4",
-            "sha256": "sha256-UjUzz/HR15C8oAT7YaSr0UFP7ubm6OhhSnN4fZ3u29I=",
+            "rev": "v1.3.1-linux-rc.3",
+            "sha256": "sha256-6U56dO3kZAcT9PBKJ/byqUPiBdrvBhdnjV0Ns+f0o8M=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://git.larpcity.xyz/larpcity/larp.git"
         },
-        "version": "v1.3.1-linux-rc.4"
+        "version": "v1.3.1-linux-rc.3"
     },
     "lava": {
         "cargoLock": null,

@@ -390,18 +390,18 @@
   };
   larp = {
     pname = "larp";
-    version = "v1.3.1-linux-rc.4";
+    version = "v1.3.1-linux-rc.3";
     src = fetchgit {
       url = "https://git.larpcity.xyz/larpcity/larp.git";
-      rev = "v1.3.1-linux-rc.4";
+      rev = "v1.3.1-linux-rc.3";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-UjUzz/HR15C8oAT7YaSr0UFP7ubm6OhhSnN4fZ3u29I=";
+      sha256 = "sha256-6U56dO3kZAcT9PBKJ/byqUPiBdrvBhdnjV0Ns+f0o8M=";
     };
     cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-UjUzz_HR15C8oAT7YaSr0UFP7ubm6OhhSnN4fZ3u29I=/Cargo.lock";
+      lockFile = ./. + "/sha256-6U56dO3kZAcT9PBKJ_byqUPiBdrvBhdnjV0Ns+f0o8M=/Cargo.lock";
       outputHashes = {
         
       };
