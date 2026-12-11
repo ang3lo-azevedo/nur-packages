@@ -9,7 +9,7 @@ let
   version = "daily-20261211";
 
   src = fetchurl {
-    url = "https://github.com/Djihads80/Eglantine/releases/download/${version}/eglantine-linux-x86_64-pgo.AppImage";
+    url = "https://github.com/Djihads80/Eglantine/releases/download/daily-20261211/eglantine_daily-20261211_linux-x86_64-pgo.AppImage";
     hash = "sha256-6mDDgAJYTlKAVEtDLjkL8KF60VCL/vDvGrAhm26tlc0=";
   };
 

@@ -37,5 +37,6 @@ echo "cheezyemu: $tag"
 
 sed -i -E \
   -e "s|(version = \")[^\"]*(\";)|\1${tag}\2|" \
+  -e "s|(url = \")[^\"]*(\";)|\1${url}\2|" \
   -e "s|(hash = \")[^\"]*(\";)|\1${hash}\2|" \
   "$nix"
