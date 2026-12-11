@@ -25,6 +25,12 @@ read -r tag url < <(
   exit 1
 }
 
+# the version already pinned means the hash is too; skip re-downloading the asset
+if [[ "$(sed -nE 's/^\s*version = "([^"]*)";.*/\1/p' "$nix")" == "$tag" ]]; then
+  echo "cheezyemu: $tag (unchanged)"
+  exit 0
+fi
+
 hash="$(nix store prefetch-file --json "$url" | jq -r .hash)"
 
 echo "cheezyemu: $tag"

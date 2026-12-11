@@ -11,6 +11,12 @@ version="$(curl -fsSL "$site/version.json" | jq -r '.loader // empty')"
   exit 1
 }
 
+# the version already pinned means the hash is too; skip re-downloading the asset
+if [[ "$(sed -nE 's/^\s*version = "([^"]*)";.*/\1/p' "$nix")" == "$version" ]]; then
+  echo "sunbird: $version (unchanged)"
+  exit 0
+fi
+
 hash="$(nix store prefetch-file --json "$site/plugins/libphoenix-linux-x86_64.so" | jq -r .hash)"
 
 echo "sunbird: $version"
