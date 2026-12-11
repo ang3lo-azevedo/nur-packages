@@ -599,6 +599,18 @@
       sha256 = "sha256-r6yio7cuSjjG4BGYg78K41ntGp18gzW5j2wv6sHnyEE=";
     };
   };
+  orion-browser-linux = {
+    pname = "orion-browser-linux";
+    version = "3f041d912a86dc5d708afbba6d6d18f08f319f71";
+    src = fetchFromGitHub {
+      owner = "kagisearch";
+      repo = "orion-linux";
+      rev = "3f041d912a86dc5d708afbba6d6d18f08f319f71";
+      fetchSubmodules = false;
+      sha256 = "sha256-+DkhFkYH9y1LYbEHDtUZj6sNx/0TE5TxAtih8O4eeLo=";
+    };
+    date = "2026-11-25";
+  };
   registry-spy = {
     pname = "registry-spy";
     version = "v1.1.0";

@@ -1,0 +1,119 @@
+diff --git a/app/src/core_module/CMakeLists.txt b/app/src/core_module/CMakeLists.txt
+index b455cd6..42f4102 100644
+--- a/app/src/core_module/CMakeLists.txt
++++ b/app/src/core_module/CMakeLists.txt
+@@ -44,11 +44,9 @@ configure_file(
+ )
+ 
+ if(ORION_USE_SYSTEM_DEPS)
+-  find_package(unofficial-sqlite3 CONFIG REQUIRED)
+-  if(NOT TARGET sqlite3::sqlite3)
+-    add_library(sqlite3::sqlite3 INTERFACE IMPORTED)
+-    target_link_libraries(sqlite3::sqlite3 INTERFACE unofficial::sqlite3::sqlite3)
+-  endif()
++  find_package(PkgConfig REQUIRED)
++  pkg_check_modules(SQLITE3 REQUIRED IMPORTED_TARGET GLOBAL sqlite3)
++  add_library(sqlite3::sqlite3 ALIAS PkgConfig::SQLITE3)
+ else()
+   find_package(sqlite3 CONFIG REQUIRED)
+ endif()
+diff --git a/app/src/core_module/cmake/gtk/WebKit.cmake b/app/src/core_module/cmake/gtk/WebKit.cmake
+index 2596c40..c9ed9be 100644
+--- a/app/src/core_module/cmake/gtk/WebKit.cmake
++++ b/app/src/core_module/cmake/gtk/WebKit.cmake
+@@ -1,60 +1,11 @@
+ include(GNUInstallDirs)
+-add_library(WebKit STATIC ${WEBKIT_SOURCE_DIR}/../../cmake/dummy.cpp)
+-install(TARGETS WebKit EXPORT orion_coreConfig
+-    RUNTIME DESTINATION bin
+-    LIBRARY DESTINATION lib
+-    ARCHIVE DESTINATION lib
+-)
++add_library(WebKit INTERFACE)
+ if(ENABLE_WEBKIT)
+-	set(CMAKE_MODULE_PATH ${CMAKE_MODULE_PATH} "${WEBKIT_SOURCE_DIR}/Source/cmake")
+-#   the find_package wouldn't find libsoup aparently not using pkg-config to do so
+-#   hence calling directly the pkg-config supplied method which obviously succeeds
+-#	find_package(LibSoup 3.0.0 REQUIRED)
+     pkg_check_modules(LIBSOUP REQUIRED libsoup-3.0)
+-    if (NOT(LIBSOUP_FOUND EQUAL 1))
+-        message(FATAL_ERROR "libsoup-3.0.pc not found")
+-    endif()
+-
+-    set(WEBKIT_SOURCE_DIR "${WEBKIT_SOURCE_DIR}")
+-    set(WEBKIT_BINARY_DIR "${CMAKE_BINARY_DIR}/WebKit")
+-
+-	ExternalProject_Add(
+-		WebKit_ExternalProject
+-		BUILD_ALWAYS 1
+-		SOURCE_DIR "${WEBKIT_SOURCE_DIR}"
+-        BINARY_DIR "${WEBKIT_BINARY_DIR}"
+-		CONFIGURE_COMMAND cmake
+-            -DPORT=GTK
+-            -DCMAKE_BUILD_TYPE=Release
+-			-DCMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}
+-			-DCMAKE_INSTALL_PREFIX=${CMAKE_INSTALL_PREFIX}
+-            -DCMAKE_INSTALL_RPATH=${CMAKE_INSTALL_RPATH}
+-			-DENABLE_SPEECH_SYNTHESIS=0
+-            -DENABLE_WK_WEB_EXTENSIONS=1
+-            -G Ninja
+-            -S "${WEBKIT_SOURCE_DIR}"
+-            -B "${WEBKIT_BINARY_DIR}"
+-		BUILD_COMMAND cmake --build "${WEBKIT_BINARY_DIR}"
+-		INSTALL_COMMAND cmake --build "${WEBKIT_BINARY_DIR}" --target install
+-		USES_TERMINAL_PATCH 1
+-		USES_TERMINAL_CONFIGURE 1
+-		USES_TERMINAL_BUILD 1
+-		LOG_INSTALL 1
+-	)
+-	set(WebKit_FOUND 1)
+-	set_target_properties(WebKit PROPERTIES OUTPUT_NAME "_dummy_")
+-	target_include_directories(WebKit PUBLIC
+-		${CMAKE_INSTALL_FULL_INCLUDEDIR}/webkitgtk-6.0
+-		${LIBSOUP_INCLUDE_DIRS}
+-	)
+-	target_link_directories(WebKit
+-        PUBLIC ${CMAKE_INSTALL_FULL_LIBDIR})
+-	target_link_libraries(WebKit
+-		"libwebkitgtk-6.0.so"
+-		"libjavascriptcoregtk-6.0.so"
+-	)
+-	target_compile_definitions(WebKit PUBLIC
+-		ENABLE_WEBKIT=1
+-	)
+-	add_dependencies(WebKit WebKit_ExternalProject)
++    pkg_check_modules(WEBKITGTK REQUIRED IMPORTED_TARGET webkitgtk-6.0 javascriptcoregtk-6.0)
++    set(WebKit_FOUND 1)
++    target_link_libraries(WebKit INTERFACE PkgConfig::WEBKITGTK)
++    target_compile_definitions(WebKit INTERFACE
++        ENABLE_WEBKIT=1
++    )
+ endif()
+diff --git a/app/src/core_module/common/CMakeLists.txt b/app/src/core_module/common/CMakeLists.txt
+index 9d961f1..c98bc4c 100755
+--- a/app/src/core_module/common/CMakeLists.txt
++++ b/app/src/core_module/common/CMakeLists.txt
+@@ -14,7 +14,7 @@ ENDIF()
+ 
+ 
+ add_submodule(zlib third_party/zlib -DZLIB_BUILD_TESTING=0 -DZLIB_BUILD_SHARED=0)
+-find_package(ZLIB CONFIG REQUIRED)
++find_package(ZLIB REQUIRED)
+ set(_zlib_tgt "")
+ if(TARGET ZLIB::ZLIBSTATIC)
+   set(_zlib_tgt ZLIB::ZLIBSTATIC)
+@@ -30,7 +30,13 @@ get_target_property(ZLIB_LIBRARY_DEBUG ${_zlib_tgt} IMPORTED_LOCATION_DEBUG)
+ get_target_property(ZLIB_LIBRARY ${_zlib_tgt} IMPORTED_LOCATION)
+ 
+ add_submodule(libuv third_party/libuv/libuv -DBUILD_TESTING=0 -DLIBUV_BUILD_SHARED=0)
+-find_package(libuv CONFIG REQUIRED)
++if(ORION_USE_SYSTEM_DEPS)
++  find_package(PkgConfig REQUIRED)
++  pkg_check_modules(LIBUV REQUIRED IMPORTED_TARGET GLOBAL libuv)
++  add_library(libuv::uv ALIAS PkgConfig::LIBUV)
++else()
++  find_package(libuv CONFIG REQUIRED)
++endif()
+ if(TARGET libuv::uv_a)
+   set(_libuv_tgt libuv::uv_a)
+ elseif(TARGET libuv::uv)

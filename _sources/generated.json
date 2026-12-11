@@ -1048,6 +1048,27 @@
         },
         "version": "v0.10.0"
     },
+    "orion-browser-linux": {
+        "cargoLock": null,
+        "date": "2026-11-25",
+        "extract": null,
+        "name": "orion-browser-linux",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "kagisearch",
+            "repo": "orion-linux",
+            "rev": "3f041d912a86dc5d708afbba6d6d18f08f319f71",
+            "sha256": "sha256-+DkhFkYH9y1LYbEHDtUZj6sNx/0TE5TxAtih8O4eeLo=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "3f041d912a86dc5d708afbba6d6d18f08f319f71"
+    },
     "registry-spy": {
         "cargoLock": null,
         "date": null,

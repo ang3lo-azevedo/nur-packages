@@ -385,3 +385,8 @@ cargo_lock = ["Cargo.lock"]
 src.manual = "2447376c3800e553599b5b6ec4f2ad8c5fa2e3d9"
 fetch.git = "https://git.larpcity.xyz/larpcity/larp.git"
 cargo_lock = ["Cargo.lock"]
+
+# Public archive with no tags, so track the default branch.
+[orion-browser-linux]
+src.git = "https://github.com/kagisearch/orion-linux.git"
+fetch.github = "kagisearch/orion-linux"
