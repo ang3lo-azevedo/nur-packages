@@ -407,6 +407,25 @@
       };
     };
   };
+  larp-main = {
+    pname = "larp-main";
+    version = "2447376c3800e553599b5b6ec4f2ad8c5fa2e3d9";
+    src = fetchgit {
+      url = "https://git.larpcity.xyz/larpcity/larp.git";
+      rev = "2447376c3800e553599b5b6ec4f2ad8c5fa2e3d9";
+      fetchSubmodules = false;
+      deepClone = false;
+      leaveDotGit = false;
+      sparseCheckout = [ ];
+      sha256 = "sha256-1OLMI7dW6JLtoW+3ms4qsvO3IVdaiorRUUn1BZhMO0s=";
+    };
+    cargoLock."Cargo.lock" = {
+      lockFile = ./. + "/sha256-1OLMI7dW6JLtoW+3ms4qsvO3IVdaiorRUUn1BZhMO0s=/Cargo.lock";
+      outputHashes = {
+        
+      };
+    };
+  };
   lava = {
     pname = "lava";
     version = "2026.1.2";

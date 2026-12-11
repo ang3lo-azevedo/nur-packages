@@ -4,6 +4,7 @@
   overlays = import ./overlays;
 
   larp = pkgs.callPackage ./pkgs/larp {};
+  larp-main = pkgs.callPackage ./pkgs/larp {source = "larp-main";};
   aiostreams-desktop = pkgs.callPackage ./pkgs/aiostreams-desktop {};
   aleapp = pkgs.callPackage ./pkgs/aleapp {
     bencoding = pkgs.callPackage ./pkgs/bencoding {};

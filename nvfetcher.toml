@@ -379,3 +379,9 @@ fetch.url = "https://github.com/nessli420/aurora/releases/download/V$ver/aurora-
 src.manual = "v1.3.1-linux-rc.3"
 fetch.git = "https://git.larpcity.xyz/larpcity/larp.git"
 cargo_lock = ["Cargo.lock"]
+
+# larp main snapshot, to compare against the rc.3 pin
+[larp-main]
+src.manual = "2447376c3800e553599b5b6ec4f2ad8c5fa2e3d9"
+fetch.git = "https://git.larpcity.xyz/larpcity/larp.git"
+cargo_lock = ["Cargo.lock"]

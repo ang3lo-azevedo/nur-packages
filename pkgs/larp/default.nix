@@ -6,11 +6,18 @@
   runtimeShell,
   pkgsCross,
   directx-shader-compiler,
+  # nvfetcher entry: larp (the pin) or larp-main
+  source ? "larp",
 }:
 let
-  sources = callPackage ../../_sources/generated.nix { };
-  pname = "larp";
-  version = lib.removePrefix "v" sources.larp.version;
+  src' = (callPackage ../../_sources/generated.nix { }).${source};
+  pname = source;
+  # a commit pin has no tag to take the version from
+  version =
+    if lib.hasPrefix "v" src'.version then
+      lib.removePrefix "v" src'.version
+    else
+      "unstable-${builtins.substring 0 7 src'.version}";
 
   mingw = pkgsCross.mingw-msvcrt-x86_64;
 
@@ -19,9 +26,9 @@ let
   larpExe = mingw.rustPlatform.buildRustPackage {
     pname = "${pname}-exe";
     inherit version;
-    inherit (sources.larp) src;
+    inherit (src') src;
 
-    cargoLock = sources.larp.cargoLock."Cargo.lock";
+    cargoLock = src'.cargoLock."Cargo.lock";
 
     cargoBuildFlags = [
       "-p"
@@ -63,7 +70,7 @@ let
 in
 stdenvNoCC.mkDerivation {
   inherit pname version;
-  inherit (sources.larp) src;
+  inherit (src') src;
 
   dontBuild = true;
 

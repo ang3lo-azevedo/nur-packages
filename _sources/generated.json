@@ -717,6 +717,31 @@
         },
         "version": "v1.3.1-linux-rc.3"
     },
+    "larp-main": {
+        "cargoLock": {
+            "Cargo.lock": [
+                "sha256-1OLMI7dW6JLtoW+3ms4qsvO3IVdaiorRUUn1BZhMO0s=/Cargo.lock",
+                {}
+            ]
+        },
+        "date": null,
+        "extract": null,
+        "name": "larp-main",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "rev": "2447376c3800e553599b5b6ec4f2ad8c5fa2e3d9",
+            "sha256": "sha256-1OLMI7dW6JLtoW+3ms4qsvO3IVdaiorRUUn1BZhMO0s=",
+            "sparseCheckout": [],
+            "type": "git",
+            "url": "https://git.larpcity.xyz/larpcity/larp.git"
+        },
+        "version": "2447376c3800e553599b5b6ec4f2ad8c5fa2e3d9"
+    },
     "lava": {
         "cargoLock": null,
         "date": null,
