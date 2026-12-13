@@ -870,21 +870,21 @@
   };
   zapfast = {
     pname = "zapfast";
-    version = "0.21.1";
+    version = "0.22.0";
     src = fetchTarball {
-      url = "https://github.com/crmne/zapfast/archive/refs/tags/v0.21.1.tar.gz";
-      sha256 = "sha256-nY1v8fY+4vOLFOEwHRnhY3lTlrQRLyljilLHE97/kGY=";
+      url = "https://github.com/crmne/zapfast/archive/refs/tags/v0.22.0.tar.gz";
+      sha256 = "sha256-/wfit1WGcPruCcWzogRw9c3SYb/6FPFWBqEQWaWOLCo=";
     };
     cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-nY1v8fY+4vOLFOEwHRnhY3lTlrQRLyljilLHE97_kGY=/Cargo.lock";
+      lockFile = ./. + "/sha256-_wfit1WGcPruCcWzogRw9c3SYb_6FPFWBqEQWaWOLCo=/Cargo.lock";
       outputHashes = {
-        "wacore-0.7.0" = "sha256-LYYjwvUaN0cLZ0MtPUIKky5Ey29MRHd815JVbd3NDLk=";
-        "fastframe-audio-0.15.4" = "sha256-EW8bwDa6P8YUyMl8dn+Ue1CIZuYphwSos02t+v7Wkcw=";
-        "dpi-0.1.1" = "sha256-hK2A6bbFZUGD9hU+kG+ZedBtix5cLrrVH4uwUEBSD+Y=";
+        "dpi-0.1.1" = "sha256-ZA/LfE+WXKioo6NFQ/5Uh+saNw44/WI3FzYUXnswHjo=";
         "cpal-0.18.2" = "sha256-ntJYSSipB0YyIpZ+zsJi0LXwtYcuBZbJHrZtGD5r4iw=";
+        "wacore-0.8.0" = "sha256-fiochihy76t/i27chqrR8PhV4vqxFuQZTAZiBJXjoSc=";
         "mp4-0.14.0" = "sha256-ZYS2obVa/n/y8FoUzk1xLmp8RoXdlfyVFmmZTISzuM8=";
+        "ecolor-0.38.0" = "sha256-0w/jc+bFW3eNhJ0mvtil5IE5zd9yVxryTxPpb6EcWzQ=";
+        "fastframe-audio-0.19.0" = "sha256-VamQJJF6XXPNMmrguIBI0Bw/ywY1Rj3X8VIk5c0fyvE=";
         "rodio-0.22.2" = "sha256-imsXaaGgE3TIkQO3GwljMSsEZDPktcFHf2mUhy3mfAo=";
-        "ecolor-0.36.2" = "sha256-rWQWy0zvdCmiKhTJtl0JFVUuz3OpQo1FPswNzXUP2Bk=";
       };
     };
   };
