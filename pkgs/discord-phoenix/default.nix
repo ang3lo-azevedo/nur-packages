@@ -7,11 +7,11 @@
   runCommand,
 }: let
   pname = "discord-phoenix";
-  version = "2.0.100825";
+  version = "2.0.101321";
 
   src = fetchurl {
-    url = "https://development.dl2.discordapp.net/distro/phoenix/development/linux/x64/2.0.100825/full.distro";
-    hash = "sha256-DXwvix5nLvluDtKT46Urf/IEvJfuE2pXh/3+V73aVAI=";
+    url = "https://stable.dl2.discordapp.net/distro/phoenix/stable/linux/x64/2.0.101321/full.distro";
+    hash = "sha256-UMvHljG9H0JvAbd1MzwMLVeapOVlwifYu7X+OMYShXc=";
   };
 
   contents =
