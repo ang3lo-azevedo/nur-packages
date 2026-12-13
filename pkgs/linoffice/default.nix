@@ -44,9 +44,9 @@ in
               --replace-fail '@STORE@' "$out/share/linoffice"
             chmod +x $out/bin/linoffice
 
-            # Desktop files ship with /PATH/ placeholders; replace with actual store paths.
-            # linoffice.desktop is the Python GUI launcher and uses a different path pattern;
-            # skip it and only install the individual Office app entries.
+            # Desktop files ship with /PATH/ placeholders, replaced with actual store paths.
+            # linoffice.desktop is the Python GUI launcher and uses a different path pattern,
+            # so skip it and only install the individual Office app entries.
             mkdir -p $out/share/applications
             for app in word excel powerpoint outlook onenote; do
               substitute "apps/desktop/$app.desktop" "$out/share/applications/$app.desktop" \

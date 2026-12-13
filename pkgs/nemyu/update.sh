@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Repins default.nix to the newest Nemyu release that ships a linux x86_64
-# AppImage. The project lives on GitLab; newer releases are sometimes
+# AppImage. The project lives on GitLab, and newer releases are sometimes
 # Windows-only, so pick the newest by date whose assets include a linux
 # AppImage. The GitLab generic-package URL embeds the commit and pipeline id, so
 # the full url is rewritten here too (not just version + hash).
@@ -30,7 +30,7 @@ read -r tag url < <(
   exit 1
 }
 
-# the version already pinned means the hash is too; skip re-downloading the asset
+# the version already pinned means the hash is too, so skip re-downloading the asset
 if [[ "$(sed -nE 's/^\s*version = "([^"]*)";.*/\1/p' "$nix")" == "$tag" ]]; then
   echo "nemyu: $tag (unchanged)"
   exit 0

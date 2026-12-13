@@ -16,7 +16,7 @@ in
       runHook postInstall
     '';
 
-    # Pass to Volatility 3 as `-p`; the plugin is then windows.bitlocker.BitlockerFVEKScan
+    # Pass to Volatility 3 as `-p`, and the plugin is then windows.bitlocker.BitlockerFVEKScan
     passthru.pluginDir = "${finalAttrs.finalPackage}/share/volatility3/plugins";
 
     meta = with lib; {

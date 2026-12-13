@@ -15,7 +15,7 @@ version="$(jq -er '.version' <<<"$distro")"
 url="$(jq -er '.url' <<<"$distro")"
 sha256="$(jq -er '.sha256 // empty' <<<"$distro" || true)"
 
-# the version already pinned means the hash is too; skip re-downloading the asset
+# the version already pinned means the hash is too, so skip re-downloading the asset
 if [[ "$(sed -nE 's/^\s*version = "([^"]*)";.*/\1/p' "$nix")" == "$version" ]]; then
   echo "discord-phoenix: $version (unchanged)"
   exit 0

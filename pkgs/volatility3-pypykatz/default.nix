@@ -18,7 +18,7 @@ in
     '';
 
     passthru = {
-      # Pass to Volatility 3 as `-p`; the plugin is then windows.pypykatz.pypykatz
+      # Pass to Volatility 3 as `-p`, and the plugin is then windows.pypykatz.pypykatz
       pluginDir = "${finalAttrs.finalPackage}/share/volatility3/plugins";
       # The plugin only wraps the pypykatz library, which must be importable by Volatility 3 itself
       pythonDependencies = [python3Packages.pypykatz];

@@ -2,7 +2,7 @@
 # Repins default.nix to the newest PokeDinner linux x86_64 AppImage release.
 #
 # The repo lives on Eden's Forgejo instance, not GitHub, so nvfetcher's release
-# trackers don't reach it; the Forgejo API is Gitea-compatible, so query it the
+# trackers don't reach it. The Forgejo API is Gitea-compatible, so query it the
 # same way. The linux asset name carries only the semver tag (no commit, unlike
 # eglantine), so version + hash are all we rewrite.
 #
@@ -32,7 +32,7 @@ read -r tag url < <(
   exit 1
 }
 
-# the version already pinned means the hash is too; skip re-downloading the asset
+# the version already pinned means the hash is too, so skip re-downloading the asset
 if [[ "$(sed -nE 's/^\s*version = "([^"]*)";.*/\1/p' "$nix")" == "$tag" ]]; then
   echo "pokedinner: $tag (unchanged)"
   exit 0

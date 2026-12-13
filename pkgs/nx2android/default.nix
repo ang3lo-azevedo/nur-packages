@@ -27,7 +27,7 @@ in
 
     src = sources.nx2android.src;
 
-    # wrapQtAppsHook only sets qtWrapperArgs here; the bin entries are our own
+    # wrapQtAppsHook only sets qtWrapperArgs here. The bin entries are our own
     # Python wrappers, so wrap them by hand with those args.
     nativeBuildInputs = [qt6.wrapQtAppsHook makeWrapper copyDesktopItems];
     # wrapQtAppsHook reads qtPluginPrefix from qtbase to build qtWrapperArgs.
@@ -44,7 +44,7 @@ in
 
       install -Dm644 gui/icon.png $out/share/icons/hicolor/256x256/apps/nx2android.png
 
-      # python -m gui is the GUI; python -m porter is the command-line porter.
+      # python -m gui is the GUI and python -m porter is the command-line porter.
       makeWrapper ${pythonEnv}/bin/python $out/bin/nx2android \
         --add-flags "-m gui" \
         --prefix PYTHONPATH : $out/share/nx2android \

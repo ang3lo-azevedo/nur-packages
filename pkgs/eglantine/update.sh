@@ -4,7 +4,7 @@
 #
 # nvfetcher can't track this: the releases are prereleases its release tracker
 # skips. So fetch the newest release by publish date from the API and rewrite it
-# here. Upstream tags several kinds (build-NN, daily-*, v*, branch-<name>); the
+# here. Upstream tags several kinds (build-NN, daily-*, v*, branch-<name>), and the
 # branch-<name> ones are throwaway testing builds and do not ship a PGO AppImage,
 # so requiring the linux-x86_64-pgo asset keeps us on the real (PGO) builds and
 # skips the testing ones. The newest PGO release by date wins whatever its tag.
@@ -35,7 +35,7 @@ read -r tag url < <(
   exit 1
 }
 
-# the version already pinned means the hash is too; skip re-downloading the asset
+# the version already pinned means the hash is too, so skip re-downloading the asset
 if [[ "$(sed -nE 's/^\s*version = "([^"]*)";.*/\1/p' "$nix")" == "$tag" ]]; then
   echo "eglantine: $tag (unchanged)"
   exit 0

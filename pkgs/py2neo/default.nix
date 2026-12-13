@@ -7,7 +7,7 @@
 }:
 python3Packages.buildPythonPackage {
   pname = "py2neo";
-  # Upstream py2neo is archived; elena's fork keeps it working on current neo4j.
+  # Upstream py2neo is archived and elena's fork keeps it working on current neo4j.
   # Its VERSION file reads 2021.2.dev0
   version = "2021.2-unstable-2023-05-19";
   pyproject = true;

@@ -4,7 +4,7 @@
 #
 # nvfetcher can't track this: the releases are prereleases its release tracker
 # skips. So fetch the newest release by publish date from the API and rewrite it
-# here. Upstream tags builds build-NN; requiring the linux-x86_64-pgo asset keeps
+# here. Upstream tags builds build-NN, and requiring the linux-x86_64-pgo asset keeps
 # us on the real (PGO) builds. The URL in default.nix templates off the tag, so
 # only version and hash change. The newest PGO release by date wins.
 #
@@ -34,7 +34,7 @@ read -r tag url < <(
   exit 1
 }
 
-# the version already pinned means the hash is too; skip re-downloading the asset
+# the version already pinned means the hash is too, so skip re-downloading the asset
 if [[ "$(sed -nE 's/^\s*version = "([^"]*)";.*/\1/p' "$nix")" == "$tag" ]]; then
   echo "smiley-eglantine: $tag (unchanged)"
   exit 0

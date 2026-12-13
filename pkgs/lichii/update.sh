@@ -5,7 +5,7 @@
 # nvfetcher can't track this: the releases are prereleases its release tracker
 # skips. So fetch the newest release by publish date from the API and rewrite it
 # here. The asset name is fixed (lichii-linux-x86_64-pgo.AppImage), so the URL
-# templates off the tag alone; the newest by date wins whatever its tag is.
+# templates off the tag alone, and the newest by date wins whatever its tag is.
 #
 # Needs: curl, jq, nix. Set GITHUB_TOKEN to avoid API rate limits.
 set -euo pipefail
@@ -34,7 +34,7 @@ read -r tag url < <(
   exit 1
 }
 
-# the version already pinned means the hash is too; skip re-downloading the asset
+# the version already pinned means the hash is too, so skip re-downloading the asset
 if [[ "$(sed -nE 's/^\s*version = "([^"]*)";.*/\1/p' "$nix")" == "$tag" ]]; then
   echo "lichii: $tag (unchanged)"
   exit 0

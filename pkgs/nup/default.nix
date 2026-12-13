@@ -31,7 +31,7 @@ in
     meta = with lib; {
       description = "Reference implementation of the NUP (NX Package) container format for Switch 1/2 game dumps";
       homepage = "https://github.com/a55uka/nup";
-      # Upstream ships no license file; treat it as unfree until one is published.
+      # Upstream ships no license file, so treat it as unfree until one is published.
       license = licenses.unfree;
       maintainers = [];
       mainProgram = "nup";
