@@ -374,16 +374,11 @@ src.github_use_latest_release = true
 src.prefix = "V"
 fetch.url = "https://github.com/nessli420/aurora/releases/download/V$ver/aurora-deb.zip"
 
-# larp: pinned, rc.4 runs ~30% slower than rc.3 here
+# larp: stable release. v1.3.1 is built from the rc.4 line, which ran about
+# 30% slower here than linux-rc.3, so re-measure FPS if you bump this.
 [larp]
-src.manual = "v1.3.1-linux-rc.3"
-fetch.git = "https://git.larpcity.xyz/larpcity/larp.git"
-cargo_lock = ["Cargo.lock"]
-
-# larp main snapshot, to compare against the rc.3 pin
-[larp-main]
-src.manual = "2447376c3800e553599b5b6ec4f2ad8c5fa2e3d9"
-fetch.git = "https://git.larpcity.xyz/larpcity/larp.git"
+src.manual = "v1.3.1"
+fetch.git = "https://github.com/larpcity/larp.git"
 cargo_lock = ["Cargo.lock"]
 
 # Public archive with no tags, so track the default branch.

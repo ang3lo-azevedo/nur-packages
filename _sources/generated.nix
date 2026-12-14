@@ -390,37 +390,18 @@
   };
   larp = {
     pname = "larp";
-    version = "v1.3.1-linux-rc.3";
+    version = "v1.3.1";
     src = fetchgit {
-      url = "https://git.larpcity.xyz/larpcity/larp.git";
-      rev = "v1.3.1-linux-rc.3";
+      url = "https://github.com/larpcity/larp.git";
+      rev = "v1.3.1";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-6U56dO3kZAcT9PBKJ/byqUPiBdrvBhdnjV0Ns+f0o8M=";
+      sha256 = "sha256-O6l6zH4WQmcSAUy3OvkvqYKxlUsI9dkKHthsTQvnmTI=";
     };
     cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-6U56dO3kZAcT9PBKJ_byqUPiBdrvBhdnjV0Ns+f0o8M=/Cargo.lock";
-      outputHashes = {
-        
-      };
-    };
-  };
-  larp-main = {
-    pname = "larp-main";
-    version = "2447376c3800e553599b5b6ec4f2ad8c5fa2e3d9";
-    src = fetchgit {
-      url = "https://git.larpcity.xyz/larpcity/larp.git";
-      rev = "2447376c3800e553599b5b6ec4f2ad8c5fa2e3d9";
-      fetchSubmodules = false;
-      deepClone = false;
-      leaveDotGit = false;
-      sparseCheckout = [ ];
-      sha256 = "sha256-1OLMI7dW6JLtoW+3ms4qsvO3IVdaiorRUUn1BZhMO0s=";
-    };
-    cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-1OLMI7dW6JLtoW+3ms4qsvO3IVdaiorRUUn1BZhMO0s=/Cargo.lock";
+      lockFile = ./. + "/sha256-O6l6zH4WQmcSAUy3OvkvqYKxlUsI9dkKHthsTQvnmTI=/Cargo.lock";
       outputHashes = {
         
       };

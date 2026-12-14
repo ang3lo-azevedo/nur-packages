@@ -6,12 +6,10 @@
   runtimeShell,
   pkgsCross,
   directx-shader-compiler,
-  # nvfetcher entry: larp (the pin) or larp-main
-  source ? "larp",
 }:
 let
-  src' = (callPackage ../../_sources/generated.nix { }).${source};
-  pname = source;
+  src' = (callPackage ../../_sources/generated.nix { }).larp;
+  pname = "larp";
   # a commit pin has no tag to take the version from
   version =
     if lib.hasPrefix "v" src'.version then
@@ -102,7 +100,7 @@ stdenvNoCC.mkDerivation {
 
   meta = {
     description = "Xbox Series to PC compatibility layer, run under Proton";
-    homepage = "https://git.larpcity.xyz/larpcity/larp";
+    homepage = "https://github.com/larpcity/larp";
     license = lib.licenses.gpl3Plus;
     mainProgram = "larp-run";
     platforms = [ "x86_64-linux" ];

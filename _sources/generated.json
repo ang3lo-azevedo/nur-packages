@@ -695,7 +695,7 @@
     "larp": {
         "cargoLock": {
             "Cargo.lock": [
-                "sha256-6U56dO3kZAcT9PBKJ_byqUPiBdrvBhdnjV0Ns+f0o8M=/Cargo.lock",
+                "sha256-O6l6zH4WQmcSAUy3OvkvqYKxlUsI9dkKHthsTQvnmTI=/Cargo.lock",
                 {}
             ]
         },
@@ -709,38 +709,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "v1.3.1-linux-rc.3",
-            "sha256": "sha256-6U56dO3kZAcT9PBKJ/byqUPiBdrvBhdnjV0Ns+f0o8M=",
+            "rev": "v1.3.1",
+            "sha256": "sha256-O6l6zH4WQmcSAUy3OvkvqYKxlUsI9dkKHthsTQvnmTI=",
             "sparseCheckout": [],
             "type": "git",
-            "url": "https://git.larpcity.xyz/larpcity/larp.git"
+            "url": "https://github.com/larpcity/larp.git"
         },
-        "version": "v1.3.1-linux-rc.3"
-    },
-    "larp-main": {
-        "cargoLock": {
-            "Cargo.lock": [
-                "sha256-1OLMI7dW6JLtoW+3ms4qsvO3IVdaiorRUUn1BZhMO0s=/Cargo.lock",
-                {}
-            ]
-        },
-        "date": null,
-        "extract": null,
-        "name": "larp-main",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "deepClone": false,
-            "fetchSubmodules": false,
-            "leaveDotGit": false,
-            "name": null,
-            "rev": "2447376c3800e553599b5b6ec4f2ad8c5fa2e3d9",
-            "sha256": "sha256-1OLMI7dW6JLtoW+3ms4qsvO3IVdaiorRUUn1BZhMO0s=",
-            "sparseCheckout": [],
-            "type": "git",
-            "url": "https://git.larpcity.xyz/larpcity/larp.git"
-        },
-        "version": "2447376c3800e553599b5b6ec4f2ad8c5fa2e3d9"
+        "version": "v1.3.1"
     },
     "lava": {
         "cargoLock": null,
