@@ -374,10 +374,11 @@ src.github_use_latest_release = true
 src.prefix = "V"
 fetch.url = "https://github.com/nessli420/aurora/releases/download/V$ver/aurora-deb.zip"
 
-# larp: stable release. v1.3.1 is built from the rc.4 line, which ran about
-# 30% slower here than linux-rc.3, so re-measure FPS if you bump this.
+# larp: track the latest stable release. releases/latest skips the per-platform
+# rc prereleases, so this follows the stable line only. Re-measure FPS after a
+# bump: the rc.4 line that fed v1.3.1 ran about 30% slower here than linux-rc.3.
 [larp]
-src.manual = "v1.3.1"
+src.github = "larpcity/larp"
 fetch.git = "https://github.com/larpcity/larp.git"
 cargo_lock = ["Cargo.lock"]
 
