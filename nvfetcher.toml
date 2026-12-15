@@ -374,13 +374,14 @@ src.github_use_latest_release = true
 src.prefix = "V"
 fetch.url = "https://github.com/nessli420/aurora/releases/download/V$ver/aurora-deb.zip"
 
-# larp: track the latest stable release. releases/latest skips the per-platform
-# rc prereleases, so this follows the stable line only. Re-measure FPS after a
-# bump: the rc.4 line that fed v1.3.1 ran about 30% slower here than linux-rc.3.
+# larp: GTA VI loader, packaged from the ready-to-run Linux release zip. Upstream
+# keeps the Linux launcher scripts (linux/run.sh) only in that asset now, not the
+# git tree. releases/latest skips the per-platform rc prereleases, so this follows
+# the stable line only. Re-measure FPS after a bump: the rc.4 line that fed v1.3.1
+# ran about 30% slower here than linux-rc.3.
 [larp]
 src.github = "larpcity/larp"
-fetch.git = "https://github.com/larpcity/larp.git"
-cargo_lock = ["Cargo.lock"]
+fetch.url = "https://github.com/larpcity/larp/releases/download/$ver/larp-$ver-linux-linux-FULL.zip"
 
 # Public archive with no tags, so track the default branch.
 [orion-browser-linux]

@@ -391,20 +391,9 @@
   larp = {
     pname = "larp";
     version = "v1.3.1";
-    src = fetchgit {
-      url = "https://github.com/larpcity/larp.git";
-      rev = "v1.3.1";
-      fetchSubmodules = false;
-      deepClone = false;
-      leaveDotGit = false;
-      sparseCheckout = [ ];
-      sha256 = "sha256-O6l6zH4WQmcSAUy3OvkvqYKxlUsI9dkKHthsTQvnmTI=";
-    };
-    cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-O6l6zH4WQmcSAUy3OvkvqYKxlUsI9dkKHthsTQvnmTI=/Cargo.lock";
-      outputHashes = {
-        
-      };
+    src = fetchurl {
+      url = "https://github.com/larpcity/larp/releases/download/v1.3.1/larp-v1.3.1-linux-linux-FULL.zip";
+      sha256 = "sha256-8pDLhB6pKHOD47pVl5X/PURHeuJ/DKmdZPfJ5zi+mZ4=";
     };
   };
   lava = {

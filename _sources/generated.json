@@ -693,27 +693,17 @@
         "version": "KytyPS5-2026-11-26-b3d8c04"
     },
     "larp": {
-        "cargoLock": {
-            "Cargo.lock": [
-                "sha256-O6l6zH4WQmcSAUy3OvkvqYKxlUsI9dkKHthsTQvnmTI=/Cargo.lock",
-                {}
-            ]
-        },
+        "cargoLock": null,
         "date": null,
         "extract": null,
         "name": "larp",
         "passthru": null,
         "pinned": false,
         "src": {
-            "deepClone": false,
-            "fetchSubmodules": false,
-            "leaveDotGit": false,
             "name": null,
-            "rev": "v1.3.1",
-            "sha256": "sha256-O6l6zH4WQmcSAUy3OvkvqYKxlUsI9dkKHthsTQvnmTI=",
-            "sparseCheckout": [],
-            "type": "git",
-            "url": "https://github.com/larpcity/larp.git"
+            "sha256": "sha256-8pDLhB6pKHOD47pVl5X/PURHeuJ/DKmdZPfJ5zi+mZ4=",
+            "type": "url",
+            "url": "https://github.com/larpcity/larp/releases/download/v1.3.1/larp-v1.3.1-linux-linux-FULL.zip"
         },
         "version": "v1.3.1"
     },
