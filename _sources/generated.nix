@@ -229,6 +229,17 @@
       sha256 = "sha256-Lq239JMa0YgtEEd89XGF0ojKzG46v5lY565zwKDzHdE=";
     };
   };
+  echo-music = {
+    pname = "echo-music";
+    version = "v1.1.1";
+    src = fetchFromGitHub {
+      owner = "EchoMusicApp";
+      repo = "Desktop";
+      rev = "v1.1.1";
+      fetchSubmodules = false;
+      sha256 = "sha256-SG+CRY2ZV0xYApNXTFkIxipsBa9iN7qpoIJT4t3g+Tc=";
+    };
+  };
   eglantine = {
     pname = "eglantine";
     version = "66ce46feb67a184ee4adae59ed07cf89c72aac9c";
@@ -266,6 +277,14 @@
     src = fetchurl {
       url = "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/download/v1.4.0/ffmpeg_encoder_plugin.dvcp.bundle.zip";
       sha256 = "sha256-0Qzsd3h/JtjX8WzkFUBdFIxg/HUKFvP1p8K0b0Ai8UY=";
+    };
+  };
+  freebuff = {
+    pname = "freebuff";
+    version = "0.2.39";
+    src = fetchurl {
+      url = "https://codebuff.com/api/releases/download/0.2.39/freebuff-linux-x64.tar.gz";
+      sha256 = "sha256-g4SIA1/Jrw/D8DIIjbQzS1oUk+NHYznmwKRF1IgPoW0=";
     };
   };
   gdsdecomp = {
@@ -392,7 +411,7 @@
     pname = "larp";
     version = "v1.3.1";
     src = fetchurl {
-      url = "https://github.com/larpcity/larp/releases/download/v1.3.1/larp-v1.3.1-linux-linux-FULL.zip";
+      url = "https://git.larpcity.xyz/larpcity/larp/releases/download/v1.3.1/larp-v1.3.1-linux-linux-FULL.zip";
       sha256 = "sha256-8pDLhB6pKHOD47pVl5X/PURHeuJ/DKmdZPfJ5zi+mZ4=";
     };
   };
@@ -720,6 +739,14 @@
       rev = "v2026.4.5";
       fetchSubmodules = false;
       sha256 = "sha256-9jOOGR37Tv3XgFWfEr4VSSXmKig/QLV2/OKvNW7gNrw=";
+    };
+  };
+  vodka = {
+    pname = "vodka";
+    version = "0.7.3";
+    src = fetchurl {
+      url = "https://github.com/skuza-oss/vodka/releases/download/v0.7.3/vodka-linux-x86_64.tar.gz";
+      sha256 = "sha256-b2LbtiMKZV9lVND4zOv3Qz3ziOZaBMUiRA43oob0Spo=";
     };
   };
   vol-rs = {

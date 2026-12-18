@@ -395,6 +395,27 @@
         },
         "version": "6.6.0"
     },
+    "echo-music": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "echo-music",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "EchoMusicApp",
+            "repo": "Desktop",
+            "rev": "v1.1.1",
+            "sha256": "sha256-SG+CRY2ZV0xYApNXTFkIxipsBa9iN7qpoIJT4t3g+Tc=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "v1.1.1"
+    },
     "eglantine": {
         "cargoLock": null,
         "date": "2026-11-12",
@@ -466,6 +487,21 @@
             "url": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/download/v1.4.0/ffmpeg_encoder_plugin.dvcp.bundle.zip"
         },
         "version": "1.4.0"
+    },
+    "freebuff": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "freebuff",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-g4SIA1/Jrw/D8DIIjbQzS1oUk+NHYznmwKRF1IgPoW0=",
+            "type": "url",
+            "url": "https://codebuff.com/api/releases/download/0.2.39/freebuff-linux-x64.tar.gz"
+        },
+        "version": "0.2.39"
     },
     "gdsdecomp": {
         "cargoLock": null,
@@ -703,7 +739,7 @@
             "name": null,
             "sha256": "sha256-8pDLhB6pKHOD47pVl5X/PURHeuJ/DKmdZPfJ5zi+mZ4=",
             "type": "url",
-            "url": "https://github.com/larpcity/larp/releases/download/v1.3.1/larp-v1.3.1-linux-linux-FULL.zip"
+            "url": "https://git.larpcity.xyz/larpcity/larp/releases/download/v1.3.1/larp-v1.3.1-linux-linux-FULL.zip"
         },
         "version": "v1.3.1"
     },
@@ -1294,6 +1330,21 @@
             "type": "github"
         },
         "version": "v2026.4.5"
+    },
+    "vodka": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "vodka",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-b2LbtiMKZV9lVND4zOv3Qz3ziOZaBMUiRA43oob0Spo=",
+            "type": "url",
+            "url": "https://github.com/skuza-oss/vodka/releases/download/v0.7.3/vodka-linux-x86_64.tar.gz"
+        },
+        "version": "0.7.3"
     },
     "vol-rs": {
         "cargoLock": null,

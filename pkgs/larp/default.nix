@@ -44,7 +44,7 @@ stdenvNoCC.mkDerivation {
 
   meta = {
     description = "Xbox Series to PC compatibility layer, run under Proton";
-    homepage = "https://github.com/larpcity/larp";
+    homepage = "https://git.larpcity.xyz/larpcity/larp";
     license = lib.licenses.gpl3Plus;
     mainProgram = "larp-run";
     sourceProvenance = [ lib.sourceTypes.binaryNativeCode ];

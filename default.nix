@@ -4,6 +4,9 @@
   overlays = import ./overlays;
 
   larp = pkgs.callPackage ./pkgs/larp {};
+  vodka = pkgs.callPackage ./pkgs/vodka {};
+  freebuff = pkgs.callPackage ./pkgs/freebuff {};
+  echo-music = pkgs.callPackage ./pkgs/echo-music {};
   aiostreams-desktop = pkgs.callPackage ./pkgs/aiostreams-desktop {};
   aleapp = pkgs.callPackage ./pkgs/aleapp {
     bencoding = pkgs.callPackage ./pkgs/bencoding {};

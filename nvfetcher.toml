@@ -376,12 +376,32 @@ fetch.url = "https://github.com/nessli420/aurora/releases/download/V$ver/aurora-
 
 # larp: GTA VI loader, packaged from the ready-to-run Linux release zip. Upstream
 # keeps the Linux launcher scripts (linux/run.sh) only in that asset now, not the
-# git tree. releases/latest skips the per-platform rc prereleases, so this follows
-# the stable line only. Re-measure FPS after a bump: the rc.4 line that fed v1.3.1
-# ran about 30% slower here than linux-rc.3.
+# git tree. Official builds moved to git.larpcity.xyz, off GitHub. Its Forgejo
+# releases/latest skips the per-platform rc prereleases, so this follows the stable
+# line only. Re-measure FPS after a bump: the rc.4 line that fed v1.3.1 ran about
+# 30% slower here than linux-rc.3.
 [larp]
-src.github = "larpcity/larp"
-fetch.url = "https://github.com/larpcity/larp/releases/download/$ver/larp-$ver-linux-linux-FULL.zip"
+src.webpage = "https://git.larpcity.xyz/api/v1/repos/larpcity/larp/releases/latest"
+src.regex = "larp-(v[0-9.]+)-linux-linux-FULL\\.zip"
+fetch.url = "https://git.larpcity.xyz/larpcity/larp/releases/download/$ver/larp-$ver-linux-linux-FULL.zip"
+
+# vodka: a larp fork, same GTA VI Xbox loader. Upstream dropped the Linux build
+# after v0.7.3 (newer releases ship Windows only), so this pins the last one.
+[vodka]
+src.manual = "0.7.3"
+fetch.url = "https://github.com/skuza-oss/vodka/releases/download/v$ver/vodka-linux-x86_64.tar.gz"
+
+# freebuff CLI: the npm package only launches this per-platform binary, so track
+# the npm version and pin the binary it would fetch.
+[freebuff]
+src.webpage = "https://registry.npmjs.org/freebuff/latest"
+src.regex = '"version":"([0-9.]+)"'
+fetch.url = "https://codebuff.com/api/releases/download/$ver/freebuff-linux-x64.tar.gz"
+
+# Echo Music desktop: built from source, so pin the repo at its latest release tag.
+[echo-music]
+src.github = "EchoMusicApp/Desktop"
+fetch.github = "EchoMusicApp/Desktop"
 
 # Public archive with no tags, so track the default branch.
 [orion-browser-linux]
