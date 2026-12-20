@@ -642,6 +642,14 @@
       sha256 = "sha256-bwCxhmgZOoIfICnFcBWBL0I77oJS/qEJNeeZtFYrODU=";
     };
   };
+  rustxng = {
+    pname = "rustxng";
+    version = "1.0.2";
+    src = fetchurl {
+      url = "https://github.com/RustXNG/RustXNG/releases/download/v1.0.2/rustxng-v1.0.2-x86_64-unknown-linux-musl";
+      sha256 = "sha256-9X2wsd/uMI2Z7spHxMvAF+ngZeHBzGqIqfaDMdK/Hjw=";
+    };
+  };
   safe-exam-browser = {
     pname = "safe-exam-browser";
     version = "3176207e21c065f0a7cfbc80df6dc3f25efaaeb9";

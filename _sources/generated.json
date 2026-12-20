@@ -1148,6 +1148,21 @@
         },
         "version": "v2026.4.5"
     },
+    "rustxng": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "rustxng",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-9X2wsd/uMI2Z7spHxMvAF+ngZeHBzGqIqfaDMdK/Hjw=",
+            "type": "url",
+            "url": "https://github.com/RustXNG/RustXNG/releases/download/v1.0.2/rustxng-v1.0.2-x86_64-unknown-linux-musl"
+        },
+        "version": "1.0.2"
+    },
     "safe-exam-browser": {
         "cargoLock": null,
         "date": "2026-10-14",

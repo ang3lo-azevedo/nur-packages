@@ -1,4 +1,6 @@
-{pkgs ? import <nixpkgs> {}}: {
+{
+  pkgs ? import <nixpkgs> {},
+}: {
   lib = import ./lib {inherit pkgs;};
   nixosModules = import ./nixos-modules;
   overlays = import ./overlays;
@@ -151,6 +153,7 @@
     pyliblzfse = pkgs.callPackage ./pkgs/pyliblzfse {};
   };
   rsactftool = pkgs.callPackage ./pkgs/rsactftool {};
+  rustxng = pkgs.callPackage ./pkgs/rustxng {};
   safe-exam-browser = pkgs.callPackage ./pkgs/safe-exam-browser {
     standardConfigKey = true;
   };

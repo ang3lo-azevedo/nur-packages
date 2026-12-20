@@ -407,3 +407,10 @@ fetch.github = "EchoMusicApp/Desktop"
 [orion-browser-linux]
 src.git = "https://github.com/kagisearch/orion-linux.git"
 fetch.github = "kagisearch/orion-linux"
+
+# RustXNG ships a static musl binary per release, so track the release tag and pin
+# the x86_64 musl asset the service runs.
+[rustxng]
+src.github = "RustXNG/RustXNG"
+src.prefix = "v"
+fetch.url = "https://github.com/RustXNG/RustXNG/releases/download/v$ver/rustxng-v$ver-x86_64-unknown-linux-musl"
