@@ -9,6 +9,7 @@ in
     pname = "ctfd-parser";
     version = sources.ctfd-parser.version;
     format = "other";
+    dontCheckPythonMetadata = true;
 
     src = sources.ctfd-parser.src;
 
