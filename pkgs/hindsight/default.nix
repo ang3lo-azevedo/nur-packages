@@ -31,6 +31,9 @@ in
 
     pythonRelaxDeps = ["puremagic"];
 
+    # setup.py uses name='pyhindsight' and a derived YYYYMMDD version, not hindsight/2026.06
+    dontCheckPythonMetadata = true;
+
     pythonImportsCheck = ["pyhindsight"];
 
     meta = with lib; {
