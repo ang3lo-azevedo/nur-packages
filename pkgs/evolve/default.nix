@@ -18,6 +18,8 @@ in
     propagatedBuildInputs = with python3Packages; [bottle maxminddb];
 
     doCheck = false;
+    # setup.py hardcodes version='1.5' while the tag is v1.6
+    dontCheckPythonMetadata = true;
 
     postInstall = ''
       install -Dm755 evolve.py $out/share/evolve/evolve.py

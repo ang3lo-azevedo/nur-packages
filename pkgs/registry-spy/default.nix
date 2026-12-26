@@ -47,6 +47,8 @@ in
     '';
 
     doCheck = false;
+    # setup.py uses name='registryspy' instead of 'registry-spy'
+    dontCheckPythonMetadata = true;
 
     meta = with lib; {
       description = "Cross-platform Windows Registry browser";

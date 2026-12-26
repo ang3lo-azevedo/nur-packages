@@ -21,6 +21,9 @@ in
       openpyxl
     ];
 
+    # setup.py hardcodes version='3.1.1' while the tag is v3.1.1.0
+    dontCheckPythonMetadata = true;
+
     meta = with lib; {
       description = "Parse and analyze NTFS Master File Table (MFT) files";
       homepage = "https://github.com/rowingdude/analyzeMFT";

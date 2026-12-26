@@ -80,6 +80,8 @@ in
       makeWrapperArgs+=("''${gappsWrapperArgs[@]}")
     '';
 
+    # pyproject.toml uses name='gleapp-forensics' instead of 'gleapp'
+    dontCheckPythonMetadata = true;
     pythonImportsCheck = ["gleapp"];
 
     meta = with lib; {

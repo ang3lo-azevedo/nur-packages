@@ -22,6 +22,8 @@ in
     ];
 
     doCheck = false;
+    # source is pinned by commit rev while setup.py hardcodes version='0.1'
+    dontCheckPythonMetadata = true;
 
     meta = with lib; {
       description = "Command-line slow-scan television decoder for audio files";
