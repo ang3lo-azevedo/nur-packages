@@ -605,21 +605,6 @@
         },
         "version": "v2026.06"
     },
-    "hookshot": {
-        "cargoLock": null,
-        "date": null,
-        "extract": null,
-        "name": "hookshot",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "name": null,
-            "sha256": "sha256-wLLpWK4A3FYAchVPiQub5CJySr2btSLWr9mSJ4i4bgI=",
-            "type": "url",
-            "url": "https://github.com/NotRexed/Hookshot/releases/download/v2.1.0/Hookshot-v2.1.0-x86_64.AppImage"
-        },
-        "version": "2.1.0"
-    },
     "ida-chat-plugin": {
         "cargoLock": null,
         "date": "2026-04-20",
@@ -797,21 +782,6 @@
             "url": "https://github.com/libyal/libfsntfs.git"
         },
         "version": "2d22e7fe338bf7cc1718e1c94a8b44769dbb1aaa"
-    },
-    "lichii-shader-sync": {
-        "cargoLock": null,
-        "date": null,
-        "extract": null,
-        "name": "lichii-shader-sync",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "name": null,
-            "sha256": "sha256-n1qXKKPoDTOXCHR3oWmoDZbSv8OY7qK5LLEdO49Spps=",
-            "type": "url",
-            "url": "https://github.com/oceanpacificpeace/lichii-shader-sync/releases/download/v1.2.1/lichii-sync-linux-amd64"
-        },
-        "version": "1.2.1"
     },
     "linoffice": {
         "cargoLock": null,
@@ -1033,21 +1003,6 @@
             "url": "https://github.com/AprilNEA/OpenLogi/archive/refs/tags/v0.9.0.tar.gz"
         },
         "version": "0.9.0"
-    },
-    "orchid": {
-        "cargoLock": null,
-        "date": null,
-        "extract": null,
-        "name": "orchid",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "name": null,
-            "sha256": "sha256-r6yio7cuSjjG4BGYg78K41ntGp18gzW5j2wv6sHnyEE=",
-            "type": "url",
-            "url": "https://github.com/MythosOfs/Orchid/releases/download/v0.10.0/orchid-v0.10.0-linux-x86_64-pgo.AppImage"
-        },
-        "version": "v0.10.0"
     },
     "orion-browser-linux": {
         "cargoLock": null,

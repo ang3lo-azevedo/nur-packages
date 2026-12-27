@@ -20,6 +20,11 @@ let
     licenseList = if builtins.isList licenseFromMeta then licenseFromMeta else [licenseFromMeta];
   in !(p.meta.broken or false) && builtins.all (license: license.free or true) licenseList;
   isCacheable = p: !(p.preferLocalBuild or false);
+  # A free package can still depend on something nixpkgs refuses to evaluate
+  # (unfree, insecure, broken), which would abort the whole build list.
+  isEvaluable = p:
+    (tryEval p.drvPath).success
+    || trace "ci.nix: skipping ${p.name}, nixpkgs refuses one of its dependencies" false;
   shouldRecurseForDerivations = p: isAttrs p && p.recurseForDerivations or false;
 
   nameValuePair = n: v: { name = n; value = v; };
@@ -48,7 +53,7 @@ let
 
 in
 rec {
-  buildPkgs = filter isBuildable nurPkgs;
+  buildPkgs = filter (p: isBuildable p && isEvaluable p) nurPkgs;
   cachePkgs = filter isCacheable buildPkgs;
 
   buildOutputs = concatMap outputsOf buildPkgs;

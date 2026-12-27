@@ -133,7 +133,6 @@
   nska-deserialize = pkgs.callPackage ./pkgs/nska-deserialize {};
   onlinefix-linux = pkgs.callPackage ./pkgs/onlinefix-linux {};
   openlogi = pkgs.callPackage ./pkgs/openlogi {};
-  orchid = pkgs.callPackage ./pkgs/orchid {};
   orion-browser-linux = pkgs.callPackage ./pkgs/orion-browser-linux {};
   pokedinner = pkgs.callPackage ./pkgs/pokedinner {};
   proton-linuwux = pkgs.callPackage ./pkgs/proton-linuwux {};

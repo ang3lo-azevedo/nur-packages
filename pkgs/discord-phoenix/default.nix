@@ -52,7 +52,9 @@
   };
 in
   appimageTools.wrapAppImage {
-    inherit pname version contents;
+    inherit pname version;
+    # nixos-26.05 only accepts src here, newer versions accept both.
+    src = contents;
 
     extraPkgs = pkgs: [
       pkgs.vulkan-loader

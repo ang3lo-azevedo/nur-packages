@@ -319,30 +319,11 @@ src.github = "DeliciousMeatPop/VRCD"
 src.prefix = "v"
 fetch.url = "https://github.com/DeliciousMeatPop/VRCD/releases/download/v$ver/vr-cyberdeck-$ver-x86_64.AppImage"
 
-# Hookshot: static recompilation of Ocarina of Time (Switch 2 remake)
-[hookshot]
-src.github = "NotRexed/Hookshot"
-src.github_use_latest_release = true
-src.prefix = "v"
-fetch.url = "https://github.com/NotRexed/Hookshot/releases/download/v$ver/Hookshot-v$ver-x86_64.AppImage"
-
-# Lichii Shader Sync
-[lichii-shader-sync]
-src.github = "oceanpacificpeace/lichii-shader-sync"
-src.github_use_latest_release = true
-src.prefix = "v"
-fetch.url = "https://github.com/oceanpacificpeace/lichii-shader-sync/releases/download/v$ver/lichii-sync-linux-amd64"
-
-# Orchid: Nintendo Switch 2 emulator
-[orchid]
-src.github = "MythosOfs/Orchid"
-src.github_use_latest_release = true
-fetch.url = "https://github.com/MythosOfs/Orchid/releases/download/$ver/orchid-$ver-linux-x86_64-pgo.AppImage"
-
 # AIOStreams desktop app
 [aiostreams-desktop]
-src.webpage = "https://github.com/Viren070/AIOStreams/releases"
-src.regex = "releases/tag/desktop-v([0-9.]+)"
+# Server releases push the desktop ones off the releases page, the git ref list has every tag
+src.webpage = "https://github.com/Viren070/AIOStreams.git/info/refs?service=git-upload-pack"
+src.regex = "refs/tags/desktop-v([0-9]+\\.[0-9]+\\.[0-9]+)\n"
 fetch.url = "https://github.com/Viren070/AIOStreams/releases/download/desktop-v$ver/aiostreams-desktop-linux-x64.flatpak"
 
 # KytyPS5: PlayStation 5 translation layer & emulator

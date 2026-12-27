@@ -7,7 +7,9 @@
   fixup-yarn-lock,
   yarn,
   nodejs,
-  typescript_5,
+  typescript,
+  # nixos-26.05 has no typescript_5: its default typescript is already 5.x.
+  typescript_5 ? typescript,
   apktool,
   zip,
   unzip,

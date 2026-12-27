@@ -1,14 +1,17 @@
 {
   appimageTools,
-  callPackage,
+  fetchurl,
   makeWrapper,
   symlinkJoin,
 }:
 let
-  sources = callPackage ../../_sources/generated.nix { };
   pname = "hookshot";
-  version = sources.hookshot.version;
-  src = sources.hookshot.src;
+  version = "2.1.0";
+  # Upstream repository deleted: pinned here because nvfetcher aborts on a 404.
+  src = fetchurl {
+    url = "https://github.com/NotRexed/Hookshot/releases/download/v${version}/Hookshot-v${version}-x86_64.AppImage";
+    hash = "sha256-wLLpWK4A3FYAchVPiQub5CJySr2btSLWr9mSJ4i4bgI=";
+  };
 
   contents = appimageTools.extract { inherit pname version src; };
 

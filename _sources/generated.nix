@@ -341,14 +341,6 @@
       sha256 = "sha256-Euc8w9sDP+jF8MOlN7c/SYpZqUrM61X7jLUdy/+3uHw=";
     };
   };
-  hookshot = {
-    pname = "hookshot";
-    version = "2.1.0";
-    src = fetchurl {
-      url = "https://github.com/NotRexed/Hookshot/releases/download/v2.1.0/Hookshot-v2.1.0-x86_64.AppImage";
-      sha256 = "sha256-wLLpWK4A3FYAchVPiQub5CJySr2btSLWr9mSJ4i4bgI=";
-    };
-  };
   ida-chat-plugin = {
     pname = "ida-chat-plugin";
     version = "883f9b3550725d81eed80c25dd28c75b320f22c7";
@@ -450,14 +442,6 @@
       sha256 = "sha256-vW5nZM5uktDJabrGfzIJZLeOpUyscSNcDBaDc9nQBgg=";
     };
     date = "2026-11-11";
-  };
-  lichii-shader-sync = {
-    pname = "lichii-shader-sync";
-    version = "1.2.1";
-    src = fetchurl {
-      url = "https://github.com/oceanpacificpeace/lichii-shader-sync/releases/download/v1.2.1/lichii-sync-linux-amd64";
-      sha256 = "sha256-n1qXKKPoDTOXCHR3oWmoDZbSv8OY7qK5LLEdO49Spps=";
-    };
   };
   linoffice = {
     pname = "linoffice";
@@ -578,14 +562,6 @@
     src = fetchTarball {
       url = "https://github.com/AprilNEA/OpenLogi/archive/refs/tags/v0.9.0.tar.gz";
       sha256 = "sha256-lJVX6pUFgv6bWDczIkLGkrx8iYIHuqu4a2Neu5rVVFI=";
-    };
-  };
-  orchid = {
-    pname = "orchid";
-    version = "v0.10.0";
-    src = fetchurl {
-      url = "https://github.com/MythosOfs/Orchid/releases/download/v0.10.0/orchid-v0.10.0-linux-x86_64-pgo.AppImage";
-      sha256 = "sha256-r6yio7cuSjjG4BGYg78K41ntGp18gzW5j2wv6sHnyEE=";
     };
   };
   orion-browser-linux = {

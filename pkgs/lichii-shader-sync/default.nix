@@ -1,15 +1,21 @@
 {
   stdenvNoCC,
-  callPackage,
+  fetchurl,
   makeWrapper,
   cacert,
 }:
-let
-  sources = callPackage ../../_sources/generated.nix { };
-in
-stdenvNoCC.mkDerivation {
+stdenvNoCC.mkDerivation rec {
   pname = "lichii-shader-sync";
-  inherit (sources.lichii-shader-sync) version src;
+  version = "1.2.1";
+
+  # Upstream removed its releases: pinned here because nvfetcher aborts on a 404.
+  src = fetchurl {
+    url = "https://github.com/oceanpacificpeace/lichii-shader-sync/releases/download/v${version}/lichii-sync-linux-amd64";
+    hash = "sha256-n1qXKKPoDTOXCHR3oWmoDZbSv8OY7qK5LLEdO49Spps=";
+  };
+
+  # Keeps it out of CI, which cannot download the source.
+  preferLocalBuild = true;
 
   dontUnpack = true;
   nativeBuildInputs = [ makeWrapper ];
