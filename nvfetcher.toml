@@ -193,6 +193,7 @@ fetch.git = "https://github.com/Zexolver/Vorion.git"
 [vol-rs]
 src.github = "daffainfo/vol-rs"
 fetch.github = "daffainfo/vol-rs"
+cargo_lock = ["Cargo.lock"]
 
 [volatility3-bitlocker]
 src.git = "https://github.com/lorelyai/volatility3-bitlocker.git"

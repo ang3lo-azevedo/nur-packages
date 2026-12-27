@@ -3,12 +3,13 @@
 # fully qualified form (windows.info.Info) so the routing rules below can match
 # them against the list of plugins vol-rs has. vol-rs resolves short names
 # itself, so an unexpanded one would slip past those rules.
-plugins=@plugins@
+plugins='@plugins@'
 
 # Prefer the user's own Volatility 3 install, which may carry local patches.
+# install.sh sets VOL3_BIN, since elsewhere `volatility` can be Volatility 2.
 vol3() {
   local vol3
-  vol3=$(type -P volatility || type -P vol3 || echo @vol3@)
+  vol3=${VOL3_BIN:-$(type -P volatility || type -P vol3 || echo '@vol3@')}
   exec "$vol3" -p "@vol3PluginDirs@" "$@"
 }
 
@@ -33,7 +34,7 @@ done
 # output.
 out=$(mktemp) err=$(mktemp)
 
-if @vol@ "${args[@]}" >"$out" 2>"$err"; then
+if '@vol@' "${args[@]}" >"$out" 2>"$err"; then
   cat "$out"
   cat "$err" >&2
   rm -f "$out" "$err"

@@ -1362,7 +1362,12 @@
         "version": "0.7.3"
     },
     "vol-rs": {
-        "cargoLock": null,
+        "cargoLock": {
+            "Cargo.lock": [
+                "sha256-C3qvHMFh_NmnAGNI9Huwh1ZkunikKcj615di+I4EE98=/Cargo.lock",
+                {}
+            ]
+        },
         "date": null,
         "extract": null,
         "name": "vol-rs",

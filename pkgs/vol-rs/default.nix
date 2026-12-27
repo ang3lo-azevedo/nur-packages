@@ -1,22 +1,20 @@
 {
   lib,
   rustPlatform,
-  fetchFromGitHub,
+  callPackage,
   makeWrapper,
 }:
 
-rustPlatform.buildRustPackage rec {
+let
+  sources = callPackage ../../_sources/generated.nix { };
+in
+rustPlatform.buildRustPackage {
   pname = "vol-rs";
-  version = "c93b75fde0ba71a3164c86d520571c58351dc64b";
+  version = lib.removePrefix "v" sources.vol-rs.version;
 
-  src = fetchFromGitHub {
-    owner = "daffainfo";
-    repo = "vol-rs";
-    rev = version;
-    hash = "sha256-ZalSSboslTk5wsr5dfo/WtE6n5+eoYR3HrNsTKWwaxI=";
-  };
+  src = sources.vol-rs.src;
 
-  cargoHash = "sha256-ofaqI1MtrC8A989CCGeiqQJFrptKMJsk18NnYNlUYFY=";
+  cargoLock = sources.vol-rs.cargoLock."Cargo.lock";
 
   nativeBuildInputs = [makeWrapper];
 

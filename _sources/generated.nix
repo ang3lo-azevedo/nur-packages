@@ -767,6 +767,12 @@
       fetchSubmodules = false;
       sha256 = "sha256-C3qvHMFh/NmnAGNI9Huwh1ZkunikKcj615di+I4EE98=";
     };
+    cargoLock."Cargo.lock" = {
+      lockFile = ./. + "/sha256-C3qvHMFh_NmnAGNI9Huwh1ZkunikKcj615di+I4EE98=/Cargo.lock";
+      outputHashes = {
+        
+      };
+    };
   };
   volatility-toolkit = {
     pname = "volatility-toolkit";

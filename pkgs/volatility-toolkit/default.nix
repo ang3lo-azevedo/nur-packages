@@ -38,10 +38,7 @@ stdenvNoCC.mkDerivation {
   ];
 
   postPatch = ''
-    sed -E -i 's/\(\([[:space:]]*[a-zA-Z0-9_]+\+\+[[:space:]]*\)\)/& || true/g' scripts/vol-analyze.sh
-    sed -i "s/='\\\\033\[/=\$'\\\\033[/" scripts/vol-analyze.sh
-    substituteInPlace scripts/vol-analyze.sh \
-      --replace-fail 'SCRIPT_NAME="$(basename "$0")"' 'SCRIPT_NAME="vol-analyze"'
+    ${runtimeShell} ${./scripts/fix-upstream.sh} scripts/vol-analyze.sh
   '';
 
   installPhase = ''
@@ -54,10 +51,10 @@ stdenvNoCC.mkDerivation {
     install -m644 docs/*.md -t $out/share/doc/volatility-toolkit
 
     HOME=$TMPDIR ${lib.getExe vol-rs} -h \
-      | awk '/^    [^ ]/ && $1 ~ /^[a-z]+(\.[A-Za-z0-9_]+)+$/ { print $1 }' \
+      | ${runtimeShell} ${./scripts/list-plugins.sh} \
       > $out/share/volatility-toolkit-plugins
     [[ -s $out/share/volatility-toolkit-plugins ]]
-    install -Dm755 ${./vol-shim.sh} $out/libexec/vol
+    install -Dm755 ${./scripts/vol-shim.sh} $out/libexec/vol
     substituteInPlace $out/libexec/vol \
       --subst-var-by shell ${runtimeShell} \
       --subst-var-by plugins $out/share/volatility-toolkit-plugins \

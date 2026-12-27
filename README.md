@@ -66,6 +66,17 @@ builtins.fetchTarball {
 }
 ```
 
+### Without Nix
+
+Most packages here need Nix. The memory forensics toolkit (`vol-analyze`, `vol`, vol-rs and Volatility 3 with third-party plugins) also has an installer for other Linux distributions and macOS:
+
+```console
+$ git clone https://github.com/ang3lo-azevedo/nur-packages
+$ ./nur-packages/pkgs/volatility-toolkit/install.sh
+```
+
+It installs into `~/.local` without root. The [memory forensics guide](https://github.com/ang3lo-azevedo/dotfiles/blob/main/modules/home-manager/cyber/forensics/memory/README.md#installing-without-nix) lists the requirements and options.
+
 ## How to use
 
 Then packages can be used or installed from the ang3lo-nur namespace.
