@@ -84,10 +84,10 @@
   };
   archi = {
     pname = "archi";
-    version = "5.11.0";
+    version = "5.12.1";
     src = fetchurl {
-      url = "https://github.com/archimatetool/archi.io/releases/latest/download/Archi-Linux64-5.11.0.tgz";
-      sha256 = "sha256-oT9PBYwW2GU8EwehRbnda93UImq8lS9YxYbEbWHbIZ4=";
+      url = "https://github.com/archimatetool/archi.io/releases/latest/download/Archi-Linux64-5.12.1.tgz";
+      sha256 = "sha256-k2QmRLjqXUCPwps9uIeMwkVluO6S3f/LMHaNwMIq+xY=";
     };
   };
   aurora = {
@@ -431,17 +431,11 @@
   };
   libfsntfs = {
     pname = "libfsntfs";
-    version = "2d22e7fe338bf7cc1718e1c94a8b44769dbb1aaa";
-    src = fetchgit {
-      url = "https://github.com/libyal/libfsntfs.git";
-      rev = "2d22e7fe338bf7cc1718e1c94a8b44769dbb1aaa";
-      fetchSubmodules = false;
-      deepClone = false;
-      leaveDotGit = false;
-      sparseCheckout = [ ];
-      sha256 = "sha256-vW5nZM5uktDJabrGfzIJZLeOpUyscSNcDBaDc9nQBgg=";
+    version = "20260827";
+    src = fetchurl {
+      url = "https://github.com/libyal/libfsntfs/releases/download/20260827/libfsntfs-experimental-20260827.tar.gz";
+      sha256 = "sha256-cvRu03TF5hvyS/hA7tEIafWToNHZEj0HIS0Oszam7tc=";
     };
-    date = "2026-11-11";
   };
   linoffice = {
     pname = "linoffice";

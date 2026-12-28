@@ -100,9 +100,11 @@ fetch.github = "p0dalirius/ctfd-parser"
 src.git = "https://github.com/libyal/libesedb.git"
 fetch.git = "https://github.com/libyal/libesedb.git"
 
+# libyal deletes older libfsntfs releases, so a hand-pinned version stops downloading.
+# They are all pre-releases, which the latest release lookup skips: follow the tags.
 [libfsntfs]
-src.git = "https://github.com/libyal/libfsntfs.git"
-fetch.git = "https://github.com/libyal/libfsntfs.git"
+src.github_tag = "libyal/libfsntfs"
+fetch.url = "https://github.com/libyal/libfsntfs/releases/download/$ver/libfsntfs-experimental-$ver.tar.gz"
 
 [sidr]
 src.github = "strozfriedberg/sidr"

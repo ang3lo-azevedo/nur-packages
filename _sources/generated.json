@@ -152,11 +152,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-oT9PBYwW2GU8EwehRbnda93UImq8lS9YxYbEbWHbIZ4=",
+            "sha256": "sha256-k2QmRLjqXUCPwps9uIeMwkVluO6S3f/LMHaNwMIq+xY=",
             "type": "url",
-            "url": "https://github.com/archimatetool/archi.io/releases/latest/download/Archi-Linux64-5.11.0.tgz"
+            "url": "https://github.com/archimatetool/archi.io/releases/latest/download/Archi-Linux64-5.12.1.tgz"
         },
-        "version": "5.11.0"
+        "version": "5.12.1"
     },
     "aurora": {
         "cargoLock": null,
@@ -765,23 +765,18 @@
     },
     "libfsntfs": {
         "cargoLock": null,
-        "date": "2026-11-11",
+        "date": null,
         "extract": null,
         "name": "libfsntfs",
         "passthru": null,
         "pinned": false,
         "src": {
-            "deepClone": false,
-            "fetchSubmodules": false,
-            "leaveDotGit": false,
             "name": null,
-            "rev": "2d22e7fe338bf7cc1718e1c94a8b44769dbb1aaa",
-            "sha256": "sha256-vW5nZM5uktDJabrGfzIJZLeOpUyscSNcDBaDc9nQBgg=",
-            "sparseCheckout": [],
-            "type": "git",
-            "url": "https://github.com/libyal/libfsntfs.git"
+            "sha256": "sha256-cvRu03TF5hvyS/hA7tEIafWToNHZEj0HIS0Oszam7tc=",
+            "type": "url",
+            "url": "https://github.com/libyal/libfsntfs/releases/download/20260827/libfsntfs-experimental-20260827.tar.gz"
         },
-        "version": "2d22e7fe338bf7cc1718e1c94a8b44769dbb1aaa"
+        "version": "20260827"
     },
     "linoffice": {
         "cargoLock": null,

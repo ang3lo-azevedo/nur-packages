@@ -16,6 +16,9 @@ stdenvNoCC.mkDerivation {
   # the release tarball holds one ready-to-run vodka/ folder
   sourceRoot = "vodka";
 
+  # Keeps it out of CI: GitHub blocks the download (DMCA).
+  preferLocalBuild = true;
+
   dontConfigure = true;
   dontBuild = true;
 

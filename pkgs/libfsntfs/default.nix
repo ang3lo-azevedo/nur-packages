@@ -1,13 +1,13 @@
 {
   stdenv,
-  fetchurl,
+  callPackage,
+  pkg-config,
 }:
-stdenv.mkDerivation rec {
-  pname = "libfsntfs";
-  version = "20240501";
+let
+  sources = callPackage ../../_sources/generated.nix { };
+in
+stdenv.mkDerivation {
+  inherit (sources.libfsntfs) pname version src;
 
-  src = fetchurl {
-    url = "https://github.com/libyal/libfsntfs/releases/download/${version}/libfsntfs-experimental-${version}.tar.gz";
-    sha256 = "sha256-xFeU2L61iGFrR9MmkU8oFje2K5WtFHRVk70jblIgqUk=";
-  };
+  nativeBuildInputs = [ pkg-config ];
 }

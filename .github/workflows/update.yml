@@ -23,6 +23,7 @@ jobs:
             
       - name: Run nvfetcher
         run: |
+          cp -r _sources "$RUNNER_TEMP/old-sources"
           # Transient fetch failures (e.g. codeberg 504s) kill the whole
           # run, so retry a few times before giving up.
           for i in 1 2 3; do
@@ -32,6 +33,10 @@ jobs:
           done
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # nvfetcher --keep-going exits 0 but drops every package it failed to fetch
+      - name: Keep the previous version of failed packages
+        run: python3 scripts/restore-failed-sources.py "$RUNNER_TEMP/old-sources" _sources nvfetcher.toml
 
       - name: Commit and push updates
         run: |

@@ -15,6 +15,9 @@ stdenvNoCC.mkDerivation {
     ];
   };
 
+  # Keeps it out of CI: the download link carries a token that expires.
+  preferLocalBuild = true;
+
   buildCommand = ''
     mkdir -p $out/bin $out/share
     tar -C $out/bin --strip=1 -x -f $src

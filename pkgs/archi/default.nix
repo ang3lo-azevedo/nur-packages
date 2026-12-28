@@ -39,6 +39,9 @@ stdenv.mkDerivation rec {
     copyDesktopItems
   ];
 
+  # JNA bundles a DragonFly BSD library that autoPatchelf takes for a Linux one.
+  autoPatchelfIgnoreMissingDeps = [ "libc.so.8" ];
+
   sourceRoot = if stdenv.hostPlatform.isDarwin then "." else null;
 
   installPhase =
