@@ -4,11 +4,11 @@
   makeWrapper,
   chromium,
   chromedriver,
-  python312,
+  python3,
   pkgs,
 }: let
   sources = pkgs.callPackage ../../_sources/generated.nix {};
-  pythonEnv = python312.withPackages (ps:
+  pythonEnv = python3.withPackages (ps:
     with ps; [
       selenium
       tkinter
