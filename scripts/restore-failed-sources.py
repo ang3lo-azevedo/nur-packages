@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Put back the _sources entries nvfetcher dropped because their fetch failed.
 
-Usage: restore-failed-sources.py OLD_SOURCES NEW_SOURCES NVFETCHER_TOML
+Usage: restore-failed-sources.py OLD_SOURCES NEW_SOURCES NVFETCHER_TOML [NAME...]
+Names given are put back as well, even though they were fetched.
 """
 
 import json
@@ -15,11 +16,14 @@ ENTRY = re.compile(r"^  (\S+) = \{\n.*?^  \};\n", re.M | re.S)
 
 
 def main():
-    old, new, config = map(Path, sys.argv[1:])
+    old, new, config = map(Path, sys.argv[1:4])
+    rejected = set(sys.argv[4:])
     wanted = tomllib.loads(config.read_text())
     old_json = json.loads((old / "generated.json").read_text())
     new_json = json.loads((new / "generated.json").read_text())
-    failed = sorted(n for n in old_json if n in wanted and n not in new_json)
+    failed = sorted(
+        n for n in old_json if n in wanted and (n not in new_json or n in rejected)
+    )
     if not failed:
         return
 

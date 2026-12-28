@@ -38,6 +38,9 @@ jobs:
       - name: Keep the previous version of failed packages
         run: python3 scripts/restore-failed-sources.py "$RUNNER_TEMP/old-sources" _sources nvfetcher.toml
 
+      - name: Build the updated packages and undo the updates that break them
+        run: python3 scripts/test-updated-packages.py "$RUNNER_TEMP/old-sources"
+
       - name: Commit and push updates
         run: |
           git config user.name "github-actions[bot]"
