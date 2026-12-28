@@ -7,7 +7,7 @@ in
 
     src = sources.scrollmpris.src;
 
-    cargoHash = "sha256-qa7uDSdwMi2aOTewYzBsw6IBCsx7T+95ah/zIcjivBw=";
+    cargoLock = sources.scrollmpris.cargoLock."Cargo.lock";
 
     buildInputs = with pkgs; [dbus];
     nativeBuildInputs = with pkgs; [pkg-config];

@@ -1135,7 +1135,12 @@
         "version": "3176207e21c065f0a7cfbc80df6dc3f25efaaeb9"
     },
     "scrollmpris": {
-        "cargoLock": null,
+        "cargoLock": {
+            "Cargo.lock": [
+                "sha256-vf+k7SDgtAgPLud92rckwUjh8zQ1QImtXJlyHFpoJ00=/Cargo.lock",
+                {}
+            ]
+        },
         "date": "2026-11-26",
         "extract": null,
         "name": "scrollmpris",
@@ -1156,7 +1161,14 @@
         "version": "626b4c76436ddf8912402de6e79096086df4287b"
     },
     "sidr": {
-        "cargoLock": null,
+        "cargoLock": {
+            "Cargo.lock": [
+                "sha256-l6J+JJaFkFTDroMz6Ldnmq40OQGmEtL6l3ZFG6yk1GQ=/Cargo.lock",
+                {
+                    "ese_parser_lib-0.2.0": "sha256-eUkyLKOSv7ZsljOXuUwWlMWWTRkIvOrlTdiaHQfB9Ek="
+                }
+            ]
+        },
         "date": null,
         "extract": null,
         "name": "sidr",

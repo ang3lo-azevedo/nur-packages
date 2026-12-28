@@ -642,6 +642,12 @@
       fetchSubmodules = false;
       sha256 = "sha256-vf+k7SDgtAgPLud92rckwUjh8zQ1QImtXJlyHFpoJ00=";
     };
+    cargoLock."Cargo.lock" = {
+      lockFile = ./. + "/sha256-vf+k7SDgtAgPLud92rckwUjh8zQ1QImtXJlyHFpoJ00=/Cargo.lock";
+      outputHashes = {
+        
+      };
+    };
     date = "2026-11-26";
   };
   sidr = {
@@ -653,6 +659,12 @@
       rev = "v0.9.2";
       fetchSubmodules = false;
       sha256 = "sha256-l6J+JJaFkFTDroMz6Ldnmq40OQGmEtL6l3ZFG6yk1GQ=";
+    };
+    cargoLock."Cargo.lock" = {
+      lockFile = ./. + "/sha256-l6J+JJaFkFTDroMz6Ldnmq40OQGmEtL6l3ZFG6yk1GQ=/Cargo.lock";
+      outputHashes = {
+        "ese_parser_lib-0.2.0" = "sha256-eUkyLKOSv7ZsljOXuUwWlMWWTRkIvOrlTdiaHQfB9Ek=";
+      };
     };
   };
   sstv = {

@@ -11,7 +11,7 @@ in
 
     src = sources.sidr.src;
 
-    cargoHash = "sha256-a9IHz0LwrYvPyNG9yOT2/OsC2EPBnaRLmPLv7FclZ/s=";
+    cargoLock = sources.sidr.cargoLock."Cargo.lock";
 
     doCheck = false;
 
