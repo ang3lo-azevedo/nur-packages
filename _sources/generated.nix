@@ -8,21 +8,21 @@
 {
   aiostreams-desktop = {
     pname = "aiostreams-desktop";
-    version = "0.25.0";
+    version = "0.33.0";
     src = fetchurl {
-      url = "https://github.com/Viren070/AIOStreams/releases/download/desktop-v0.25.0/aiostreams-desktop-linux-x64.flatpak";
-      sha256 = "sha256-qafCziTquHgbSDOrNwEMv19dy5t0Exzw1Id+84Fv/2o=";
+      url = "https://github.com/Viren070/AIOStreams/releases/download/desktop-v0.33.0/aiostreams-desktop-linux-x64.flatpak";
+      sha256 = "sha256-g9ugY4RlsQcBHMStvaUbYO0HWvor06n7fwRji81bF5o=";
     };
   };
   aleapp = {
     pname = "aleapp";
-    version = "v2026.4.5";
+    version = "v2026.5.1";
     src = fetchFromGitHub {
       owner = "abrignoni";
       repo = "ALEAPP";
-      rev = "v2026.4.5";
+      rev = "v2026.5.1";
       fetchSubmodules = false;
-      sha256 = "sha256-KlxENMho7b1tJNrDfjoZS8gLbtjSIrmX6NCvuPhhhQw=";
+      sha256 = "sha256-XDSfRYwDXo4IcLpzt4Wpzj7X0PfygdbPat6f42FaEOM=";
     };
   };
   analyzeMFT = {
@@ -38,37 +38,37 @@
   };
   angr-management = {
     pname = "angr-management";
-    version = "v10.0.6";
+    version = "v10.0.10";
     src = fetchurl {
-      url = "https://github.com/angr/angr-management/releases/download/v10.0.6/angr-management-v10.0.6-x86_64.AppImage";
-      sha256 = "sha256-slUaWIYPZSsTLnI7zpNEjmz6H2O43jfLksA3Ksfgsaw=";
+      url = "https://github.com/angr/angr-management/releases/download/v10.0.10/angr-management-v10.0.10-x86_64.AppImage";
+      sha256 = "sha256-ChzNTVFAxtA8cz94OR5qIkIb7CRx7CoKdomOQbst5lk=";
     };
   };
   angr-management-src = {
     pname = "angr-management-src";
-    version = "v10.0.6";
+    version = "v10.0.10";
     src = fetchFromGitHub {
       owner = "angr";
       repo = "angr-management";
-      rev = "v10.0.6";
+      rev = "v10.0.10";
       fetchSubmodules = false;
-      sha256 = "sha256-1vgT9hyaTpxeGHDgJjPDFazegVcYdi75jygLE/3Yj+8=";
+      sha256 = "sha256-Py+E/IB7ShypJNFs+XGoS3AQGN3f6hemVs+ZLlS9oN8=";
     };
   };
   anyps5-prx = {
     pname = "anyps5-prx";
-    version = "0.1.5";
+    version = "0.1.6";
     src = fetchurl {
-      url = "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/prx-linux-v0.1.5.tar.gz";
-      sha256 = "sha256-snaXMSFOAxXXCtaCzR3tFDPXVPnlKGKQ39x2i0PK/zc=";
+      url = "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.6/prx-linux-v0.1.6.tar.gz";
+      sha256 = "sha256-8L3Jv83bZQ0opXm4e6E4p9u3V2JFDyfWTaAAwVkAy+4=";
     };
   };
   anyps5-relinker = {
     pname = "anyps5-relinker";
-    version = "0.1.5";
+    version = "0.1.6";
     src = fetchurl {
-      url = "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/relinker-v0.1.5";
-      sha256 = "sha256-ZQHOT08osm6+69NLebhNvNEKD/3zMdIadmAG1J4uK9E=";
+      url = "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.6/relinker-v0.1.6";
+      sha256 = "sha256-m11w3Xm9j7kYpMZArcY8hMt0acDfY9zu4r8oCrIIFj0=";
     };
   };
   apk-mitm = {
@@ -92,10 +92,10 @@
   };
   aurora = {
     pname = "aurora";
-    version = "4.1.0";
+    version = "4.2.0";
     src = fetchurl {
-      url = "https://github.com/nessli420/aurora/releases/download/V4.1.0/aurora-deb.zip";
-      sha256 = "sha256-g+ewawwjHfzQGVq7OLH9vpY/Y3Z5IYs7tm7Pgg3r/kM=";
+      url = "https://github.com/nessli420/aurora/releases/download/V4.2.0/aurora-deb.zip";
+      sha256 = "sha256-8Fmt+aAM8hX2HQ9zHfaFwIvYd42pU7GJs30vNZyBgWY=";
     };
   };
   autodesk-fusion = {
@@ -114,26 +114,26 @@
   };
   batch-leapp = {
     pname = "batch-leapp";
-    version = "v1.2.0";
+    version = "v1.2.1";
     src = fetchFromGitHub {
       owner = "abrignoni";
       repo = "batch-leapp";
-      rev = "v1.2.0";
+      rev = "v1.2.1";
       fetchSubmodules = false;
-      sha256 = "sha256-BuhpYwWr2oZspUypnsvKEzn7Fg3jDll4i41ev7HW87Q=";
+      sha256 = "sha256-igOOzEDId6ocl8GsNXkLmt6lL2iFQA6aTd6cOC3lwqk=";
     };
   };
   ccl-chromium-reader = {
     pname = "ccl-chromium-reader";
-    version = "1bc482c0078cad4288ad0a0072ef46d7d7929596";
+    version = "ba41fda2cb9332bf4d94fd96294b3e4b34f2d9ec";
     src = fetchFromGitHub {
       owner = "cclgroupltd";
       repo = "ccl_chromium_reader";
-      rev = "1bc482c0078cad4288ad0a0072ef46d7d7929596";
+      rev = "ba41fda2cb9332bf4d94fd96294b3e4b34f2d9ec";
       fetchSubmodules = false;
-      sha256 = "sha256-mGYwSW7xb0jbDlWVr2j/K0ITbJlXn/GD4XgSzZcwtUM=";
+      sha256 = "sha256-kUVbk2aeyt6IQhySTNNeXc5CLWb1wT8lVRuvZbnST/Q=";
     };
-    date = "2026-11-09";
+    date = "2026-12-17";
   };
   ccl-mozilla-reader = {
     pname = "ccl-mozilla-reader";
@@ -212,13 +212,13 @@
   };
   dleapp = {
     pname = "dleapp";
-    version = "v2026.4.5";
+    version = "v2026.5.1";
     src = fetchFromGitHub {
       owner = "abrignoni";
       repo = "DLEAPP";
-      rev = "v2026.4.5";
+      rev = "v2026.5.1";
       fetchSubmodules = false;
-      sha256 = "sha256-Nfvcr3hnPVy4L2gem1kk0ekeWYTLrFOXoJruGSU5804=";
+      sha256 = "sha256-qte2dew+dPZWHRTHajdoFEFCm9lPGl5P/Tn03YdD0nE=";
     };
   };
   dnspy = {
@@ -242,15 +242,15 @@
   };
   eglantine = {
     pname = "eglantine";
-    version = "66ce46feb67a184ee4adae59ed07cf89c72aac9c";
+    version = "5e60a33f137aebff3001e67fee433ccbe235c3b6";
     src = fetchFromGitHub {
       owner = "Djihads80";
       repo = "Eglantine";
-      rev = "66ce46feb67a184ee4adae59ed07cf89c72aac9c";
+      rev = "5e60a33f137aebff3001e67fee433ccbe235c3b6";
       fetchSubmodules = false;
-      sha256 = "sha256-e50DY4KDJxN3lB5Q7S8CNCypG1Pl6qP8Mngs9V6wYaM=";
+      sha256 = "sha256-FeBNk100tY/acc3fl08iLWHnv9j1y2O0sXFEKHfe++k=";
     };
-    date = "2026-11-12";
+    date = "2026-12-28";
   };
   ese-database-view = {
     pname = "ese-database-view";
@@ -273,10 +273,10 @@
   };
   ffmpeg-encoder-plugin-resolve = {
     pname = "ffmpeg-encoder-plugin-resolve";
-    version = "1.4.0";
+    version = "1.5.2";
     src = fetchurl {
-      url = "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/download/v1.4.0/ffmpeg_encoder_plugin.dvcp.bundle.zip";
-      sha256 = "sha256-0Qzsd3h/JtjX8WzkFUBdFIxg/HUKFvP1p8K0b0Ai8UY=";
+      url = "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/download/v1.5.2/ffmpeg_encoder_plugin.dvcp.bundle.zip";
+      sha256 = "sha256-Z9koV4rnF3hJnqAJsik7FSzcIxSVrt4SPOp9mMHkrXQ=";
     };
   };
   freebuff = {
@@ -305,13 +305,13 @@
   };
   gleapp = {
     pname = "gleapp";
-    version = "v2026.5.7";
+    version = "v2026.5.10";
     src = fetchFromGitHub {
       owner = "abrignoni";
       repo = "GLEAPP";
-      rev = "v2026.5.7";
+      rev = "v2026.5.10";
       fetchSubmodules = false;
-      sha256 = "sha256-rsf3OuXy9TgXlp8NfBaCvr9QKMiO3ZvexPcL63U5mU8=";
+      sha256 = "sha256-m7k+N0slSdkBDmUajEAKvfd87MEQzxFmEwiUeUKWIOY=";
     };
   };
   harbor = {
@@ -324,21 +324,21 @@
   };
   hayabusa = {
     pname = "hayabusa";
-    version = "4.4.0";
+    version = "4.6.1";
     src = fetchurl {
-      url = "https://github.com/Yamato-Security/hayabusa/releases/download/v4.4.0/hayabusa-4.4.0-lin-x64-gnu.zip";
-      sha256 = "sha256-EAfEPJ0DRzx5bDldTUPXHD+zTRYNX76ZE031VpNEZPE=";
+      url = "https://github.com/Yamato-Security/hayabusa/releases/download/v4.6.1/hayabusa-4.6.1-lin-x64-gnu.zip";
+      sha256 = "sha256-V4Csj9Oqgg6Bmvg3aZaWaYUQAmoOMcJ3+1ulPMu020s=";
     };
   };
   hindsight = {
     pname = "hindsight";
-    version = "v2026.06";
+    version = "v2026.11";
     src = fetchFromGitHub {
       owner = "obsidianforensics";
       repo = "hindsight";
-      rev = "v2026.06";
+      rev = "v2026.11";
       fetchSubmodules = false;
-      sha256 = "sha256-Euc8w9sDP+jF8MOlN7c/SYpZqUrM61X7jLUdy/+3uHw=";
+      sha256 = "sha256-mhWt8w4DRCycrM7z6zgEO/G4x8vSFpCjzQEHgnieMKo=";
     };
   };
   ida-chat-plugin = {
@@ -355,13 +355,13 @@
   };
   ileapp = {
     pname = "ileapp";
-    version = "v2026.4.6";
+    version = "v2026.5.1";
     src = fetchFromGitHub {
       owner = "abrignoni";
       repo = "iLEAPP";
-      rev = "v2026.4.6";
+      rev = "v2026.5.1";
       fetchSubmodules = false;
-      sha256 = "sha256-FnegiEfturGfT27gbqwkmNmeAX5sJidp5Tm2s7c6Oew=";
+      sha256 = "sha256-k/HKFyv+HM/c3sYgmJA5GhnKw/2snvToUYD3xAvdRdg=";
     };
   };
   ist-fenix-auto-enroller = {
@@ -377,57 +377,57 @@
   };
   jackify = {
     pname = "jackify";
-    version = "0.8.1.3";
+    version = "0.8.2";
     src = fetchurl {
-      url = "https://github.com/Omni-guides/Jackify/releases/download/v0.8.1.3/Jackify.AppImage";
-      sha256 = "sha256-Z3T4Gu3WxnyMOO7kIF/BSXGJfNurmcZULTWCl4rzlTI=";
+      url = "https://github.com/Omni-guides/Jackify/releases/download/v0.8.2/Jackify.AppImage";
+      sha256 = "sha256-YbbMigpv96nTJPdkw8+103CzVhNW8KvSyEIXYfvW52Q=";
     };
   };
   kytyps5 = {
     pname = "kytyps5";
-    version = "KytyPS5-2026-11-26-b3d8c04";
+    version = "KytyPS5-2026-12-04-d3e3251";
     src = fetchurl {
-      url = "https://github.com/KytyPS5/KytyPS5/releases/download/KytyPS5-2026-11-26-b3d8c04/KytyPS5-2026-11-26-b3d8c04-Linux-x86_64.tar.gz";
-      sha256 = "sha256-m/oWO59Cimo1420ZMYT3qVUU8KOs9XSBs6s8ij5E0i8=";
+      url = "https://github.com/KytyPS5/KytyPS5/releases/download/KytyPS5-2026-12-04-d3e3251/KytyPS5-2026-12-04-d3e3251-Linux-x86_64.tar.gz";
+      sha256 = "sha256-dYdoCi65erkeWm+2YXMlL/JrONx4vJk6l4c1arkt/SU=";
     };
   };
   kytyps5-icon = {
     pname = "kytyps5-icon";
-    version = "KytyPS5-2026-11-26-b3d8c04";
+    version = "KytyPS5-2026-12-04-d3e3251";
     src = fetchurl {
-      url = "https://raw.githubusercontent.com/KytyPS5/KytyPS5/KytyPS5-2026-11-26-b3d8c04/src/launcher/icons/kyty.svg";
+      url = "https://raw.githubusercontent.com/KytyPS5/KytyPS5/KytyPS5-2026-12-04-d3e3251/src/launcher/icons/kyty.svg";
       sha256 = "sha256-M8Iia2u2U3bT7aN/YkpTmmy6nTlj/tPXEPz21+zA1+A=";
     };
   };
   larp = {
     pname = "larp";
-    version = "v1.3.1";
+    version = "v1.4.0";
     src = fetchurl {
-      url = "https://git.larpcity.xyz/larpcity/larp/releases/download/v1.3.1/larp-v1.3.1-linux-linux-FULL.zip";
-      sha256 = "sha256-8pDLhB6pKHOD47pVl5X/PURHeuJ/DKmdZPfJ5zi+mZ4=";
+      url = "https://git.larpcity.xyz/larpcity/larp/releases/download/v1.4.0/larp-v1.4.0-linux-linux-FULL.zip";
+      sha256 = "sha256-+Zto/lSrNI+8pmtDbx5PEDg0e6vp6LCaW5qtfpy8nQM=";
     };
   };
   lava = {
     pname = "lava";
-    version = "2026.1.2";
+    version = "2026.1.4";
     src = fetchurl {
-      url = "https://github.com/leapps-org/LAVA-releases/releases/download/v2026.1.2/LAVA-2026.1.2-Linux_x64.AppImage";
-      sha256 = "sha256-d2ppRRVZAKAyfsDAsu7J3bfs05eIvUCp5U46tlGHwsE=";
+      url = "https://github.com/leapps-org/LAVA-releases/releases/download/v2026.1.4/LAVA-2026.1.4-Linux_x64.AppImage";
+      sha256 = "sha256-+Z3/ukqDsjtmKDpPqfshU125fTnqw7vRSFUE72jnKw0=";
     };
   };
   libesedb = {
     pname = "libesedb";
-    version = "bd12fbe75d31005a4180688f0b49400445b321fb";
+    version = "ae30d0cacecc9acb74acd4d2c56f6a99cd0d0f78";
     src = fetchgit {
       url = "https://github.com/libyal/libesedb.git";
-      rev = "bd12fbe75d31005a4180688f0b49400445b321fb";
+      rev = "ae30d0cacecc9acb74acd4d2c56f6a99cd0d0f78";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-9Nzet/23vodrPi24l6rlfSXPpdiXF5ZRpTkSnuDSV2c=";
+      sha256 = "sha256-eBtZQEUkWeIES6CfDv+7xb10PV/l8+a6Az/EHOb/tck=";
     };
-    date = "2026-11-07";
+    date = "2026-12-25";
   };
   libfsntfs = {
     pname = "libfsntfs";
@@ -439,13 +439,13 @@
   };
   linoffice = {
     pname = "linoffice";
-    version = "v3.1.0";
+    version = "v3.3.0";
     src = fetchFromGitHub {
       owner = "eylenburg";
       repo = "linoffice";
-      rev = "v3.1.0";
+      rev = "v3.3.0";
       fetchSubmodules = false;
-      sha256 = "sha256-971+u/QCX1STKTTvq+1TFcEtKi/NzqXXD6AvfV34SzM=";
+      sha256 = "sha256-QsctigYAx8m87cTYuJtrqTOi3QbGSTeqxj1VxXGdhwk=";
     };
   };
   lleapp = {
@@ -484,10 +484,10 @@
   };
   nordvpn = {
     pname = "nordvpn";
-    version = "6.0.2";
+    version = "6.2.1";
     src = fetchurl {
-      url = "https://repo.nordvpn.com/deb/nordvpn/debian/pool/main/n/nordvpn/nordvpn_6.0.2_amd64.deb";
-      sha256 = "sha256-gd95B8qM1U4O0ItSId1r4rwqrJxHMAYlv5SUqN6pQ+E=";
+      url = "https://repo.nordvpn.com/deb/nordvpn/debian/pool/main/n/nordvpn/nordvpn_6.2.1_amd64.deb";
+      sha256 = "sha256-nZBo88g9g5WXtyS2uTNZ8K4G5132APHNYBwv4CjLFz4=";
     };
   };
   nsp-box = {
@@ -524,15 +524,15 @@
   };
   nx2android = {
     pname = "nx2android";
-    version = "00f41ec9c0f436bf76a5cd2d5a214e848e860b64";
+    version = "edb8b502185bb4a67af652296adb93d1d669654f";
     src = fetchFromGitHub {
       owner = "shirai91";
       repo = "nx2android";
-      rev = "00f41ec9c0f436bf76a5cd2d5a214e848e860b64";
+      rev = "edb8b502185bb4a67af652296adb93d1d669654f";
       fetchSubmodules = false;
-      sha256 = "sha256-Luu+jaqFwjS+XFr9x+vTTYv5GxzeFT+ZIlLscTjue9I=";
+      sha256 = "sha256-WKjCJhGoxxO5tEKhjWSK24vuHcXj/0YtphlL6kPqliU=";
     };
-    date = "2026-11-13";
+    date = "2026-12-23";
   };
   nx2navi = {
     pname = "nx2navi";
@@ -603,21 +603,21 @@
   };
   rleapp = {
     pname = "rleapp";
-    version = "v2026.4.5";
+    version = "v2026.5.1";
     src = fetchFromGitHub {
       owner = "abrignoni";
       repo = "RLEAPP";
-      rev = "v2026.4.5";
+      rev = "v2026.5.1";
       fetchSubmodules = false;
-      sha256 = "sha256-bwCxhmgZOoIfICnFcBWBL0I77oJS/qEJNeeZtFYrODU=";
+      sha256 = "sha256-5JJtqfU8PFb6RVpe8d/3sOw4JKFQJwxlUB5TmfSEPyg=";
     };
   };
   rustxng = {
     pname = "rustxng";
-    version = "1.0.2";
+    version = "1.7.0";
     src = fetchurl {
-      url = "https://github.com/RustXNG/RustXNG/releases/download/v1.0.2/rustxng-v1.0.2-x86_64-unknown-linux-musl";
-      sha256 = "sha256-9X2wsd/uMI2Z7spHxMvAF+ngZeHBzGqIqfaDMdK/Hjw=";
+      url = "https://github.com/RustXNG/RustXNG/releases/download/v1.7.0/rustxng-v1.7.0-x86_64-unknown-linux-musl";
+      sha256 = "sha256-KuE1qcVmjZkZlRxfxswSr+gjwPWM2C6Tzu/CgqLcUgs=";
     };
   };
   safe-exam-browser = {
@@ -634,15 +634,15 @@
   };
   scrollmpris = {
     pname = "scrollmpris";
-    version = "21df3617577758ef5f8a92255faece8ecceec22a";
+    version = "626b4c76436ddf8912402de6e79096086df4287b";
     src = fetchFromGitHub {
       owner = "BEST8OY";
       repo = "ScrollMPRIS";
-      rev = "21df3617577758ef5f8a92255faece8ecceec22a";
+      rev = "626b4c76436ddf8912402de6e79096086df4287b";
       fetchSubmodules = false;
-      sha256 = "sha256-9NlInhEBS7VjYE8K0UyJRhzkPgbWVGdrq2Vu52pN5EU=";
+      sha256 = "sha256-vf+k7SDgtAgPLud92rckwUjh8zQ1QImtXJlyHFpoJ00=";
     };
-    date = "2026-09-18";
+    date = "2026-11-26";
   };
   sidr = {
     pname = "sidr";
@@ -680,10 +680,10 @@
   };
   stremio-enhanced = {
     pname = "stremio-enhanced";
-    version = "1.2.0";
+    version = "1.3.2";
     src = fetchurl {
-      url = "https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.2.0/Stremio.Enhanced-1.2.0.AppImage";
-      sha256 = "sha256-a+knxg/rd5Ied4RVK8Gg7xeFElovJab0gqxpjs11fAU=";
+      url = "https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.2/Stremio.Enhanced-1.3.2.AppImage";
+      sha256 = "sha256-NtEgPnj2aVSdY5y7y32wcWY0TT+6AJz+AKyE7UDqCuk=";
     };
   };
   tpm-keyring-unlock = {
@@ -710,13 +710,13 @@
   };
   vleapp = {
     pname = "vleapp";
-    version = "v2026.4.5";
+    version = "v2026.5.1";
     src = fetchFromGitHub {
       owner = "abrignoni";
       repo = "VLEAPP";
-      rev = "v2026.4.5";
+      rev = "v2026.5.1";
       fetchSubmodules = false;
-      sha256 = "sha256-9jOOGR37Tv3XgFWfEr4VSSXmKig/QLV2/OKvNW7gNrw=";
+      sha256 = "sha256-BJhovwwBZrrxT2kJ3kOVO4bXz75rER92qSjzl9OH5dk=";
     };
   };
   vodka = {
@@ -843,28 +843,28 @@
   };
   vrcd = {
     pname = "vrcd";
-    version = "1.9.0";
+    version = "2.2.0";
     src = fetchurl {
-      url = "https://github.com/DeliciousMeatPop/VRCD/releases/download/v1.9.0/vr-cyberdeck-1.9.0-x86_64.AppImage";
-      sha256 = "sha256-y68hMWwsN7e15nWzccVW0ADahugzm5HjATIv55UETQQ=";
+      url = "https://github.com/DeliciousMeatPop/VRCD/releases/download/v2.2.0/vr-cyberdeck-2.2.0-x86_64.AppImage";
+      sha256 = "sha256-9GuBenG2qKMmJ0HHOSaUSrmVWOK+A7iLU/7YFcjQnrg=";
     };
   };
   zapfast = {
     pname = "zapfast";
-    version = "0.22.0";
+    version = "0.23.0";
     src = fetchTarball {
-      url = "https://github.com/crmne/zapfast/archive/refs/tags/v0.22.0.tar.gz";
-      sha256 = "sha256-/wfit1WGcPruCcWzogRw9c3SYb/6FPFWBqEQWaWOLCo=";
+      url = "https://github.com/crmne/zapfast/archive/refs/tags/v0.23.0.tar.gz";
+      sha256 = "sha256-oUB3L4yrrJ993sN0a3VMqZ0oYh3xzbSAb6cisDtLH00=";
     };
     cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-_wfit1WGcPruCcWzogRw9c3SYb_6FPFWBqEQWaWOLCo=/Cargo.lock";
+      lockFile = ./. + "/sha256-oUB3L4yrrJ993sN0a3VMqZ0oYh3xzbSAb6cisDtLH00=/Cargo.lock";
       outputHashes = {
-        "dpi-0.1.1" = "sha256-ZA/LfE+WXKioo6NFQ/5Uh+saNw44/WI3FzYUXnswHjo=";
+        "fastframe-audio-0.20.0" = "sha256-bv+/yP0IoraBBOQ2xraTxUIKByyb1qYo6ToXsG1pIKs=";
+        "dpi-0.1.1" = "sha256-N0T4PZCyIjjsaQQtcRpiS/dQHQ7dj94QgM11Od1FYuY=";
         "cpal-0.18.2" = "sha256-ntJYSSipB0YyIpZ+zsJi0LXwtYcuBZbJHrZtGD5r4iw=";
-        "wacore-0.8.0" = "sha256-fiochihy76t/i27chqrR8PhV4vqxFuQZTAZiBJXjoSc=";
         "mp4-0.14.0" = "sha256-ZYS2obVa/n/y8FoUzk1xLmp8RoXdlfyVFmmZTISzuM8=";
-        "ecolor-0.38.0" = "sha256-0w/jc+bFW3eNhJ0mvtil5IE5zd9yVxryTxPpb6EcWzQ=";
-        "fastframe-audio-0.19.0" = "sha256-VamQJJF6XXPNMmrguIBI0Bw/ywY1Rj3X8VIk5c0fyvE=";
+        "ecolor-0.38.0" = "sha256-YnVUxXIKe4KeF1b8DYDBzZf/V8zTRrLAnnUAFKwLLWE=";
+        "wacore-0.9.0" = "sha256-dYvZT18IC1fs9i6Bw6djyX7+LETm/152Ag9+RrjpmgQ=";
         "rodio-0.22.2" = "sha256-imsXaaGgE3TIkQO3GwljMSsEZDPktcFHf2mUhy3mfAo=";
       };
     };

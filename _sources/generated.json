@@ -8,11 +8,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-qafCziTquHgbSDOrNwEMv19dy5t0Exzw1Id+84Fv/2o=",
+            "sha256": "sha256-g9ugY4RlsQcBHMStvaUbYO0HWvor06n7fwRji81bF5o=",
             "type": "url",
-            "url": "https://github.com/Viren070/AIOStreams/releases/download/desktop-v0.25.0/aiostreams-desktop-linux-x64.flatpak"
+            "url": "https://github.com/Viren070/AIOStreams/releases/download/desktop-v0.33.0/aiostreams-desktop-linux-x64.flatpak"
         },
-        "version": "0.25.0"
+        "version": "0.33.0"
     },
     "aleapp": {
         "cargoLock": null,
@@ -28,12 +28,12 @@
             "name": null,
             "owner": "abrignoni",
             "repo": "ALEAPP",
-            "rev": "v2026.4.5",
-            "sha256": "sha256-KlxENMho7b1tJNrDfjoZS8gLbtjSIrmX6NCvuPhhhQw=",
+            "rev": "v2026.5.1",
+            "sha256": "sha256-XDSfRYwDXo4IcLpzt4Wpzj7X0PfygdbPat6f42FaEOM=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v2026.4.5"
+        "version": "v2026.5.1"
     },
     "analyzeMFT": {
         "cargoLock": null,
@@ -65,11 +65,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-slUaWIYPZSsTLnI7zpNEjmz6H2O43jfLksA3Ksfgsaw=",
+            "sha256": "sha256-ChzNTVFAxtA8cz94OR5qIkIb7CRx7CoKdomOQbst5lk=",
             "type": "url",
-            "url": "https://github.com/angr/angr-management/releases/download/v10.0.6/angr-management-v10.0.6-x86_64.AppImage"
+            "url": "https://github.com/angr/angr-management/releases/download/v10.0.10/angr-management-v10.0.10-x86_64.AppImage"
         },
-        "version": "v10.0.6"
+        "version": "v10.0.10"
     },
     "angr-management-src": {
         "cargoLock": null,
@@ -85,12 +85,12 @@
             "name": null,
             "owner": "angr",
             "repo": "angr-management",
-            "rev": "v10.0.6",
-            "sha256": "sha256-1vgT9hyaTpxeGHDgJjPDFazegVcYdi75jygLE/3Yj+8=",
+            "rev": "v10.0.10",
+            "sha256": "sha256-Py+E/IB7ShypJNFs+XGoS3AQGN3f6hemVs+ZLlS9oN8=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v10.0.6"
+        "version": "v10.0.10"
     },
     "anyps5-prx": {
         "cargoLock": null,
@@ -101,11 +101,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-snaXMSFOAxXXCtaCzR3tFDPXVPnlKGKQ39x2i0PK/zc=",
+            "sha256": "sha256-8L3Jv83bZQ0opXm4e6E4p9u3V2JFDyfWTaAAwVkAy+4=",
             "type": "url",
-            "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/prx-linux-v0.1.5.tar.gz"
+            "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.6/prx-linux-v0.1.6.tar.gz"
         },
-        "version": "0.1.5"
+        "version": "0.1.6"
     },
     "anyps5-relinker": {
         "cargoLock": null,
@@ -116,11 +116,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-ZQHOT08osm6+69NLebhNvNEKD/3zMdIadmAG1J4uK9E=",
+            "sha256": "sha256-m11w3Xm9j7kYpMZArcY8hMt0acDfY9zu4r8oCrIIFj0=",
             "type": "url",
-            "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/relinker-v0.1.5"
+            "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.6/relinker-v0.1.6"
         },
-        "version": "0.1.5"
+        "version": "0.1.6"
     },
     "apk-mitm": {
         "cargoLock": null,
@@ -167,11 +167,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-g+ewawwjHfzQGVq7OLH9vpY/Y3Z5IYs7tm7Pgg3r/kM=",
+            "sha256": "sha256-8Fmt+aAM8hX2HQ9zHfaFwIvYd42pU7GJs30vNZyBgWY=",
             "type": "url",
-            "url": "https://github.com/nessli420/aurora/releases/download/V4.1.0/aurora-deb.zip"
+            "url": "https://github.com/nessli420/aurora/releases/download/V4.2.0/aurora-deb.zip"
         },
-        "version": "4.1.0"
+        "version": "4.2.0"
     },
     "autodesk-fusion": {
         "cargoLock": null,
@@ -207,16 +207,16 @@
             "name": null,
             "owner": "abrignoni",
             "repo": "batch-leapp",
-            "rev": "v1.2.0",
-            "sha256": "sha256-BuhpYwWr2oZspUypnsvKEzn7Fg3jDll4i41ev7HW87Q=",
+            "rev": "v1.2.1",
+            "sha256": "sha256-igOOzEDId6ocl8GsNXkLmt6lL2iFQA6aTd6cOC3lwqk=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v1.2.0"
+        "version": "v1.2.1"
     },
     "ccl-chromium-reader": {
         "cargoLock": null,
-        "date": "2026-11-09",
+        "date": "2026-12-17",
         "extract": null,
         "name": "ccl-chromium-reader",
         "passthru": null,
@@ -228,12 +228,12 @@
             "name": null,
             "owner": "cclgroupltd",
             "repo": "ccl_chromium_reader",
-            "rev": "1bc482c0078cad4288ad0a0072ef46d7d7929596",
-            "sha256": "sha256-mGYwSW7xb0jbDlWVr2j/K0ITbJlXn/GD4XgSzZcwtUM=",
+            "rev": "ba41fda2cb9332bf4d94fd96294b3e4b34f2d9ec",
+            "sha256": "sha256-kUVbk2aeyt6IQhySTNNeXc5CLWb1wT8lVRuvZbnST/Q=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "1bc482c0078cad4288ad0a0072ef46d7d7929596"
+        "version": "ba41fda2cb9332bf4d94fd96294b3e4b34f2d9ec"
     },
     "ccl-mozilla-reader": {
         "cargoLock": null,
@@ -373,12 +373,12 @@
             "name": null,
             "owner": "abrignoni",
             "repo": "DLEAPP",
-            "rev": "v2026.4.5",
-            "sha256": "sha256-Nfvcr3hnPVy4L2gem1kk0ekeWYTLrFOXoJruGSU5804=",
+            "rev": "v2026.5.1",
+            "sha256": "sha256-qte2dew+dPZWHRTHajdoFEFCm9lPGl5P/Tn03YdD0nE=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v2026.4.5"
+        "version": "v2026.5.1"
     },
     "dnspy": {
         "cargoLock": null,
@@ -418,7 +418,7 @@
     },
     "eglantine": {
         "cargoLock": null,
-        "date": "2026-11-12",
+        "date": "2026-12-28",
         "extract": null,
         "name": "eglantine",
         "passthru": null,
@@ -430,12 +430,12 @@
             "name": null,
             "owner": "Djihads80",
             "repo": "Eglantine",
-            "rev": "66ce46feb67a184ee4adae59ed07cf89c72aac9c",
-            "sha256": "sha256-e50DY4KDJxN3lB5Q7S8CNCypG1Pl6qP8Mngs9V6wYaM=",
+            "rev": "5e60a33f137aebff3001e67fee433ccbe235c3b6",
+            "sha256": "sha256-FeBNk100tY/acc3fl08iLWHnv9j1y2O0sXFEKHfe++k=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "66ce46feb67a184ee4adae59ed07cf89c72aac9c"
+        "version": "5e60a33f137aebff3001e67fee433ccbe235c3b6"
     },
     "ese-database-view": {
         "cargoLock": null,
@@ -482,11 +482,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-0Qzsd3h/JtjX8WzkFUBdFIxg/HUKFvP1p8K0b0Ai8UY=",
+            "sha256": "sha256-Z9koV4rnF3hJnqAJsik7FSzcIxSVrt4SPOp9mMHkrXQ=",
             "type": "url",
-            "url": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/download/v1.4.0/ffmpeg_encoder_plugin.dvcp.bundle.zip"
+            "url": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/download/v1.5.2/ffmpeg_encoder_plugin.dvcp.bundle.zip"
         },
-        "version": "1.4.0"
+        "version": "1.5.2"
     },
     "freebuff": {
         "cargoLock": null,
@@ -547,12 +547,12 @@
             "name": null,
             "owner": "abrignoni",
             "repo": "GLEAPP",
-            "rev": "v2026.5.7",
-            "sha256": "sha256-rsf3OuXy9TgXlp8NfBaCvr9QKMiO3ZvexPcL63U5mU8=",
+            "rev": "v2026.5.10",
+            "sha256": "sha256-m7k+N0slSdkBDmUajEAKvfd87MEQzxFmEwiUeUKWIOY=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v2026.5.7"
+        "version": "v2026.5.10"
     },
     "harbor": {
         "cargoLock": null,
@@ -578,11 +578,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-EAfEPJ0DRzx5bDldTUPXHD+zTRYNX76ZE031VpNEZPE=",
+            "sha256": "sha256-V4Csj9Oqgg6Bmvg3aZaWaYUQAmoOMcJ3+1ulPMu020s=",
             "type": "url",
-            "url": "https://github.com/Yamato-Security/hayabusa/releases/download/v4.4.0/hayabusa-4.4.0-lin-x64-gnu.zip"
+            "url": "https://github.com/Yamato-Security/hayabusa/releases/download/v4.6.1/hayabusa-4.6.1-lin-x64-gnu.zip"
         },
-        "version": "4.4.0"
+        "version": "4.6.1"
     },
     "hindsight": {
         "cargoLock": null,
@@ -598,12 +598,12 @@
             "name": null,
             "owner": "obsidianforensics",
             "repo": "hindsight",
-            "rev": "v2026.06",
-            "sha256": "sha256-Euc8w9sDP+jF8MOlN7c/SYpZqUrM61X7jLUdy/+3uHw=",
+            "rev": "v2026.11",
+            "sha256": "sha256-mhWt8w4DRCycrM7z6zgEO/G4x8vSFpCjzQEHgnieMKo=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v2026.06"
+        "version": "v2026.11"
     },
     "ida-chat-plugin": {
         "cargoLock": null,
@@ -640,12 +640,12 @@
             "name": null,
             "owner": "abrignoni",
             "repo": "iLEAPP",
-            "rev": "v2026.4.6",
-            "sha256": "sha256-FnegiEfturGfT27gbqwkmNmeAX5sJidp5Tm2s7c6Oew=",
+            "rev": "v2026.5.1",
+            "sha256": "sha256-k/HKFyv+HM/c3sYgmJA5GhnKw/2snvToUYD3xAvdRdg=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v2026.4.6"
+        "version": "v2026.5.1"
     },
     "ist-fenix-auto-enroller": {
         "cargoLock": null,
@@ -677,11 +677,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-Z3T4Gu3WxnyMOO7kIF/BSXGJfNurmcZULTWCl4rzlTI=",
+            "sha256": "sha256-YbbMigpv96nTJPdkw8+103CzVhNW8KvSyEIXYfvW52Q=",
             "type": "url",
-            "url": "https://github.com/Omni-guides/Jackify/releases/download/v0.8.1.3/Jackify.AppImage"
+            "url": "https://github.com/Omni-guides/Jackify/releases/download/v0.8.2/Jackify.AppImage"
         },
-        "version": "0.8.1.3"
+        "version": "0.8.2"
     },
     "kytyps5": {
         "cargoLock": null,
@@ -692,11 +692,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-m/oWO59Cimo1420ZMYT3qVUU8KOs9XSBs6s8ij5E0i8=",
+            "sha256": "sha256-dYdoCi65erkeWm+2YXMlL/JrONx4vJk6l4c1arkt/SU=",
             "type": "url",
-            "url": "https://github.com/KytyPS5/KytyPS5/releases/download/KytyPS5-2026-11-26-b3d8c04/KytyPS5-2026-11-26-b3d8c04-Linux-x86_64.tar.gz"
+            "url": "https://github.com/KytyPS5/KytyPS5/releases/download/KytyPS5-2026-12-04-d3e3251/KytyPS5-2026-12-04-d3e3251-Linux-x86_64.tar.gz"
         },
-        "version": "KytyPS5-2026-11-26-b3d8c04"
+        "version": "KytyPS5-2026-12-04-d3e3251"
     },
     "kytyps5-icon": {
         "cargoLock": null,
@@ -709,9 +709,9 @@
             "name": null,
             "sha256": "sha256-M8Iia2u2U3bT7aN/YkpTmmy6nTlj/tPXEPz21+zA1+A=",
             "type": "url",
-            "url": "https://raw.githubusercontent.com/KytyPS5/KytyPS5/KytyPS5-2026-11-26-b3d8c04/src/launcher/icons/kyty.svg"
+            "url": "https://raw.githubusercontent.com/KytyPS5/KytyPS5/KytyPS5-2026-12-04-d3e3251/src/launcher/icons/kyty.svg"
         },
-        "version": "KytyPS5-2026-11-26-b3d8c04"
+        "version": "KytyPS5-2026-12-04-d3e3251"
     },
     "larp": {
         "cargoLock": null,
@@ -722,11 +722,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-8pDLhB6pKHOD47pVl5X/PURHeuJ/DKmdZPfJ5zi+mZ4=",
+            "sha256": "sha256-+Zto/lSrNI+8pmtDbx5PEDg0e6vp6LCaW5qtfpy8nQM=",
             "type": "url",
-            "url": "https://git.larpcity.xyz/larpcity/larp/releases/download/v1.3.1/larp-v1.3.1-linux-linux-FULL.zip"
+            "url": "https://git.larpcity.xyz/larpcity/larp/releases/download/v1.4.0/larp-v1.4.0-linux-linux-FULL.zip"
         },
-        "version": "v1.3.1"
+        "version": "v1.4.0"
     },
     "lava": {
         "cargoLock": null,
@@ -737,15 +737,15 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-d2ppRRVZAKAyfsDAsu7J3bfs05eIvUCp5U46tlGHwsE=",
+            "sha256": "sha256-+Z3/ukqDsjtmKDpPqfshU125fTnqw7vRSFUE72jnKw0=",
             "type": "url",
-            "url": "https://github.com/leapps-org/LAVA-releases/releases/download/v2026.1.2/LAVA-2026.1.2-Linux_x64.AppImage"
+            "url": "https://github.com/leapps-org/LAVA-releases/releases/download/v2026.1.4/LAVA-2026.1.4-Linux_x64.AppImage"
         },
-        "version": "2026.1.2"
+        "version": "2026.1.4"
     },
     "libesedb": {
         "cargoLock": null,
-        "date": "2026-11-07",
+        "date": "2026-12-25",
         "extract": null,
         "name": "libesedb",
         "passthru": null,
@@ -755,13 +755,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "bd12fbe75d31005a4180688f0b49400445b321fb",
-            "sha256": "sha256-9Nzet/23vodrPi24l6rlfSXPpdiXF5ZRpTkSnuDSV2c=",
+            "rev": "ae30d0cacecc9acb74acd4d2c56f6a99cd0d0f78",
+            "sha256": "sha256-eBtZQEUkWeIES6CfDv+7xb10PV/l8+a6Az/EHOb/tck=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://github.com/libyal/libesedb.git"
         },
-        "version": "bd12fbe75d31005a4180688f0b49400445b321fb"
+        "version": "ae30d0cacecc9acb74acd4d2c56f6a99cd0d0f78"
     },
     "libfsntfs": {
         "cargoLock": null,
@@ -792,12 +792,12 @@
             "name": null,
             "owner": "eylenburg",
             "repo": "linoffice",
-            "rev": "v3.1.0",
-            "sha256": "sha256-971+u/QCX1STKTTvq+1TFcEtKi/NzqXXD6AvfV34SzM=",
+            "rev": "v3.3.0",
+            "sha256": "sha256-QsctigYAx8m87cTYuJtrqTOi3QbGSTeqxj1VxXGdhwk=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v3.1.0"
+        "version": "v3.3.0"
     },
     "lleapp": {
         "cargoLock": null,
@@ -871,11 +871,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-gd95B8qM1U4O0ItSId1r4rwqrJxHMAYlv5SUqN6pQ+E=",
+            "sha256": "sha256-nZBo88g9g5WXtyS2uTNZ8K4G5132APHNYBwv4CjLFz4=",
             "type": "url",
-            "url": "https://repo.nordvpn.com/deb/nordvpn/debian/pool/main/n/nordvpn/nordvpn_6.0.2_amd64.deb"
+            "url": "https://repo.nordvpn.com/deb/nordvpn/debian/pool/main/n/nordvpn/nordvpn_6.2.1_amd64.deb"
         },
-        "version": "6.0.2"
+        "version": "6.2.1"
     },
     "nsp-box": {
         "cargoLock": null,
@@ -936,7 +936,7 @@
     },
     "nx2android": {
         "cargoLock": null,
-        "date": "2026-11-13",
+        "date": "2026-12-23",
         "extract": null,
         "name": "nx2android",
         "passthru": null,
@@ -948,12 +948,12 @@
             "name": null,
             "owner": "shirai91",
             "repo": "nx2android",
-            "rev": "00f41ec9c0f436bf76a5cd2d5a214e848e860b64",
-            "sha256": "sha256-Luu+jaqFwjS+XFr9x+vTTYv5GxzeFT+ZIlLscTjue9I=",
+            "rev": "edb8b502185bb4a67af652296adb93d1d669654f",
+            "sha256": "sha256-WKjCJhGoxxO5tEKhjWSK24vuHcXj/0YtphlL6kPqliU=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "00f41ec9c0f436bf76a5cd2d5a214e848e860b64"
+        "version": "edb8b502185bb4a67af652296adb93d1d669654f"
     },
     "nx2navi": {
         "cargoLock": null,
@@ -1091,12 +1091,12 @@
             "name": null,
             "owner": "abrignoni",
             "repo": "RLEAPP",
-            "rev": "v2026.4.5",
-            "sha256": "sha256-bwCxhmgZOoIfICnFcBWBL0I77oJS/qEJNeeZtFYrODU=",
+            "rev": "v2026.5.1",
+            "sha256": "sha256-5JJtqfU8PFb6RVpe8d/3sOw4JKFQJwxlUB5TmfSEPyg=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v2026.4.5"
+        "version": "v2026.5.1"
     },
     "rustxng": {
         "cargoLock": null,
@@ -1107,11 +1107,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-9X2wsd/uMI2Z7spHxMvAF+ngZeHBzGqIqfaDMdK/Hjw=",
+            "sha256": "sha256-KuE1qcVmjZkZlRxfxswSr+gjwPWM2C6Tzu/CgqLcUgs=",
             "type": "url",
-            "url": "https://github.com/RustXNG/RustXNG/releases/download/v1.0.2/rustxng-v1.0.2-x86_64-unknown-linux-musl"
+            "url": "https://github.com/RustXNG/RustXNG/releases/download/v1.7.0/rustxng-v1.7.0-x86_64-unknown-linux-musl"
         },
-        "version": "1.0.2"
+        "version": "1.7.0"
     },
     "safe-exam-browser": {
         "cargoLock": null,
@@ -1136,7 +1136,7 @@
     },
     "scrollmpris": {
         "cargoLock": null,
-        "date": "2026-09-18",
+        "date": "2026-11-26",
         "extract": null,
         "name": "scrollmpris",
         "passthru": null,
@@ -1148,12 +1148,12 @@
             "name": null,
             "owner": "BEST8OY",
             "repo": "ScrollMPRIS",
-            "rev": "21df3617577758ef5f8a92255faece8ecceec22a",
-            "sha256": "sha256-9NlInhEBS7VjYE8K0UyJRhzkPgbWVGdrq2Vu52pN5EU=",
+            "rev": "626b4c76436ddf8912402de6e79096086df4287b",
+            "sha256": "sha256-vf+k7SDgtAgPLud92rckwUjh8zQ1QImtXJlyHFpoJ00=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "21df3617577758ef5f8a92255faece8ecceec22a"
+        "version": "626b4c76436ddf8912402de6e79096086df4287b"
     },
     "sidr": {
         "cargoLock": null,
@@ -1227,11 +1227,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-a+knxg/rd5Ied4RVK8Gg7xeFElovJab0gqxpjs11fAU=",
+            "sha256": "sha256-NtEgPnj2aVSdY5y7y32wcWY0TT+6AJz+AKyE7UDqCuk=",
             "type": "url",
-            "url": "https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.2.0/Stremio.Enhanced-1.2.0.AppImage"
+            "url": "https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.2/Stremio.Enhanced-1.3.2.AppImage"
         },
-        "version": "1.2.0"
+        "version": "1.3.2"
     },
     "tpm-keyring-unlock": {
         "cargoLock": null,
@@ -1289,12 +1289,12 @@
             "name": null,
             "owner": "abrignoni",
             "repo": "VLEAPP",
-            "rev": "v2026.4.5",
-            "sha256": "sha256-9jOOGR37Tv3XgFWfEr4VSSXmKig/QLV2/OKvNW7gNrw=",
+            "rev": "v2026.5.1",
+            "sha256": "sha256-BJhovwwBZrrxT2kJ3kOVO4bXz75rER92qSjzl9OH5dk=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v2026.4.5"
+        "version": "v2026.5.1"
     },
     "vodka": {
         "cargoLock": null,
@@ -1513,24 +1513,24 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-y68hMWwsN7e15nWzccVW0ADahugzm5HjATIv55UETQQ=",
+            "sha256": "sha256-9GuBenG2qKMmJ0HHOSaUSrmVWOK+A7iLU/7YFcjQnrg=",
             "type": "url",
-            "url": "https://github.com/DeliciousMeatPop/VRCD/releases/download/v1.9.0/vr-cyberdeck-1.9.0-x86_64.AppImage"
+            "url": "https://github.com/DeliciousMeatPop/VRCD/releases/download/v2.2.0/vr-cyberdeck-2.2.0-x86_64.AppImage"
         },
-        "version": "1.9.0"
+        "version": "2.2.0"
     },
     "zapfast": {
         "cargoLock": {
             "Cargo.lock": [
-                "sha256-_wfit1WGcPruCcWzogRw9c3SYb_6FPFWBqEQWaWOLCo=/Cargo.lock",
+                "sha256-oUB3L4yrrJ993sN0a3VMqZ0oYh3xzbSAb6cisDtLH00=/Cargo.lock",
                 {
                     "cpal-0.18.2": "sha256-ntJYSSipB0YyIpZ+zsJi0LXwtYcuBZbJHrZtGD5r4iw=",
-                    "dpi-0.1.1": "sha256-ZA/LfE+WXKioo6NFQ/5Uh+saNw44/WI3FzYUXnswHjo=",
-                    "ecolor-0.38.0": "sha256-0w/jc+bFW3eNhJ0mvtil5IE5zd9yVxryTxPpb6EcWzQ=",
-                    "fastframe-audio-0.19.0": "sha256-VamQJJF6XXPNMmrguIBI0Bw/ywY1Rj3X8VIk5c0fyvE=",
+                    "dpi-0.1.1": "sha256-N0T4PZCyIjjsaQQtcRpiS/dQHQ7dj94QgM11Od1FYuY=",
+                    "ecolor-0.38.0": "sha256-YnVUxXIKe4KeF1b8DYDBzZf/V8zTRrLAnnUAFKwLLWE=",
+                    "fastframe-audio-0.20.0": "sha256-bv+/yP0IoraBBOQ2xraTxUIKByyb1qYo6ToXsG1pIKs=",
                     "mp4-0.14.0": "sha256-ZYS2obVa/n/y8FoUzk1xLmp8RoXdlfyVFmmZTISzuM8=",
                     "rodio-0.22.2": "sha256-imsXaaGgE3TIkQO3GwljMSsEZDPktcFHf2mUhy3mfAo=",
-                    "wacore-0.8.0": "sha256-fiochihy76t/i27chqrR8PhV4vqxFuQZTAZiBJXjoSc="
+                    "wacore-0.9.0": "sha256-dYvZT18IC1fs9i6Bw6djyX7+LETm/152Ag9+RrjpmgQ="
                 }
             ]
         },
@@ -1540,10 +1540,10 @@
         "passthru": null,
         "pinned": false,
         "src": {
-            "sha256": "sha256-/wfit1WGcPruCcWzogRw9c3SYb/6FPFWBqEQWaWOLCo=",
+            "sha256": "sha256-oUB3L4yrrJ993sN0a3VMqZ0oYh3xzbSAb6cisDtLH00=",
             "type": "tarball",
-            "url": "https://github.com/crmne/zapfast/archive/refs/tags/v0.22.0.tar.gz"
+            "url": "https://github.com/crmne/zapfast/archive/refs/tags/v0.23.0.tar.gz"
         },
-        "version": "0.22.0"
+        "version": "0.23.0"
     }
 }
