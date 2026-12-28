@@ -2,7 +2,6 @@
   lib,
   python3Packages,
   callPackage,
-  ccl-chromium-reader,
 }: let
   sources = callPackage ../../_sources/generated.nix {};
 in
@@ -17,6 +16,7 @@ in
 
     dependencies = with python3Packages; [
       bottle
+      brotli
       keyring
       protobuf
       puremagic
@@ -24,17 +24,22 @@ in
       rich
       tzdata
       xlsxwriter
-      # Not in upstream's metadata because it is not on PyPI. Without it the
-      # cache, IndexedDB and LocalStorage parsers are silently skipped.
-      ccl-chromium-reader
+      zstd
     ];
 
-    pythonRelaxDeps = ["puremagic"];
+    pythonRelaxDeps = ["puremagic" "zstd"];
 
     # setup.py uses name='pyhindsight' and a derived YYYYMMDD version, not hindsight/2026.06
     dontCheckPythonMetadata = true;
 
     pythonImportsCheck = ["pyhindsight"];
+
+    # The entry points import the "hindsight" module, but bin/ comes first on the
+    # path and hindsight.py there is a shell wrapper.
+    postFixup = ''
+      ln -sf hindsight.py $out/bin/hindsight
+      ln -sf hindsight_gui.py $out/bin/hindsight-gui
+    '';
 
     meta = with lib; {
       description = "Browser forensics for Google Chrome and Chromium";

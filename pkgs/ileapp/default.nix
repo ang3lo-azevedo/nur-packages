@@ -35,7 +35,6 @@
       pandas
       pgpy
       pillow
-      pillow-heif
       protobuf
       pyasn1
       pycryptodome
@@ -46,6 +45,11 @@
       standard-imghdr
       tkinter
       zstandard
+      argon2-cffi
+      inflate64
+      msgpack
+      pyahocorasick
+      (callPackage ../heicreader {})
     ]);
 in
   stdenvNoCC.mkDerivation {
@@ -60,13 +64,6 @@ in
     ];
 
     dontBuild = true;
-
-    # The GUI looks for its assets under the working directory, which only
-    # works when it is started from a source checkout
-    postPatch = ''
-      substituteInPlace ileappGUI.py \
-        --replace-fail 'base_path = os.path.abspath(".")' 'base_path = os.path.dirname(os.path.abspath(__file__))'
-    '';
 
     desktopItems = [
       (makeDesktopItem {
@@ -87,7 +84,7 @@ in
       runHook preInstall
       mkdir -p $out/share/ileapp $out/bin
       install -Dm444 assets/icon.png $out/share/icons/hicolor/256x256/apps/ileapp.png
-      cp -r ileapp.py ileappGUI.py assets leapp_functions scripts $out/share/ileapp/
+      cp -r ileapp.py ileappGUI.py assets data leapp_functions scripts $out/share/ileapp/
       makeWrapper ${python}/bin/python $out/bin/ileapp --add-flags $out/share/ileapp/ileapp.py \
         --prefix PATH : ${lib.makeBinPath [unifiedlog-iterator]}
       makeWrapper ${python}/bin/python $out/bin/ileapp-gui --add-flags $out/share/ileapp/ileappGUI.py \

@@ -29,7 +29,6 @@
       pdfminer-six
       pefile
       pillow
-      pillow-heif
       pycryptodome
       pyliblzfse
       pynacl
@@ -43,6 +42,11 @@
       tkinter
       xmltodict
       zstandard
+      cryptography
+      inflate64
+      msgpack
+      pyyaml
+      (callPackage ../heicreader {})
     ]);
 in
   stdenvNoCC.mkDerivation {
@@ -57,13 +61,6 @@ in
     ];
 
     dontBuild = true;
-
-    # The GUI looks for its assets under the working directory, which only
-    # works when it is started from a source checkout
-    postPatch = ''
-      substituteInPlace dleappGUI.py \
-        --replace-fail 'base_path = os.path.abspath(".")' 'base_path = os.path.dirname(os.path.abspath(__file__))'
-    '';
 
     desktopItems = [
       (makeDesktopItem {
@@ -84,7 +81,7 @@ in
       runHook preInstall
       mkdir -p $out/share/dleapp $out/bin
       install -Dm444 assets/icon.png $out/share/icons/hicolor/256x256/apps/dleapp.png
-      cp -r dleapp.py dleappGUI.py assets leapp_functions scripts *.dlprofile $out/share/dleapp/
+      cp -r dleapp.py dleappGUI.py assets data leapp_functions scripts *.dlprofile $out/share/dleapp/
       makeWrapper ${python}/bin/python $out/bin/dleapp --add-flags $out/share/dleapp/dleapp.py \
         --prefix PATH : ${lib.makeBinPath [unifiedlog-iterator]}
       makeWrapper ${python}/bin/python $out/bin/dleapp-gui --add-flags $out/share/dleapp/dleappGUI.py \

@@ -23,7 +23,6 @@
       packaging
       pdfminer-six
       pillow
-      pillow-heif
       pycryptodome
       pyliblzfse
       pypdf
@@ -32,6 +31,10 @@
       tkinter
       xmltodict
       zstandard
+      argon2-cffi
+      inflate64
+      msgpack
+      (callPackage ../heicreader {})
     ]);
 in
   stdenvNoCC.mkDerivation {
@@ -46,13 +49,6 @@ in
     ];
 
     dontBuild = true;
-
-    # The GUI looks for its assets under the working directory, which only
-    # works when it is started from a source checkout
-    postPatch = ''
-      substituteInPlace rleappGUI.py \
-        --replace-fail 'base_path = os.path.abspath(".")' 'base_path = os.path.dirname(os.path.abspath(__file__))'
-    '';
 
     desktopItems = [
       (makeDesktopItem {
@@ -71,7 +67,7 @@ in
       runHook preInstall
       mkdir -p $out/share/rleapp $out/bin
       install -Dm444 assets/icon.png $out/share/icons/hicolor/256x256/apps/rleapp.png
-      cp -r rleapp.py rleappGUI.py assets leapp_functions scripts $out/share/rleapp/
+      cp -r rleapp.py rleappGUI.py assets data leapp_functions scripts $out/share/rleapp/
       makeWrapper ${python}/bin/python $out/bin/rleapp --add-flags $out/share/rleapp/rleapp.py
       makeWrapper ${python}/bin/python $out/bin/rleapp-gui --add-flags $out/share/rleapp/rleappGUI.py
       runHook postInstall

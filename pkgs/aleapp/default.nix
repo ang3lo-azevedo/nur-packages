@@ -26,11 +26,17 @@
     ps:
       with ps; [
         writable-copies
+        argon2-cffi
         bcrypt
         beautifulsoup4
         bencoding
+        brotli
+        cryptography
+        dulwich
         fitdecode
         folium
+        inflate64
+        msgpack
         packaging
         pillow
         polyline
@@ -45,6 +51,7 @@
         xmltodict
         tkinter
         zstandard
+        (callPackage ../heicreader {})
       ]
   );
 in
@@ -60,13 +67,6 @@ in
     ];
 
     dontBuild = true;
-
-    # The GUI looks for its assets under the working directory, which only
-    # works when it is started from a source checkout
-    postPatch = ''
-      substituteInPlace aleappGUI.py \
-        --replace-fail 'base_path = os.path.abspath(".")' 'base_path = os.path.dirname(os.path.abspath(__file__))'
-    '';
 
     desktopItems = [
       (makeDesktopItem {
@@ -88,7 +88,7 @@ in
       runHook preInstall
       mkdir -p $out/share/aleapp $out/bin
       install -Dm444 assets/icon.png $out/share/icons/hicolor/256x256/apps/aleapp.png
-      cp -r aleapp.py aleappGUI.py assets leapp_functions scripts $out/share/aleapp/
+      cp -r aleapp.py aleappGUI.py assets data leapp_functions scripts $out/share/aleapp/
       makeWrapper ${python}/bin/python $out/bin/aleapp --add-flags $out/share/aleapp/aleapp.py
       makeWrapper ${python}/bin/python $out/bin/aleapp-gui --add-flags $out/share/aleapp/aleappGUI.py
       runHook postInstall

@@ -78,13 +78,10 @@
     pyliblzfse = pkgs.callPackage ./pkgs/pyliblzfse {};
     texture2ddecoder = pkgs.callPackage ./pkgs/texture2ddecoder {};
   };
+  heicreader = pkgs.callPackage ./pkgs/heicreader {};
   harbor = pkgs.callPackage ./pkgs/harbor {};
   hayabusa = pkgs.callPackage ./pkgs/hayabusa {};
-  hindsight = pkgs.callPackage ./pkgs/hindsight {
-    ccl-chromium-reader = pkgs.callPackage ./pkgs/ccl-chromium-reader {
-      ccl-simplesnappy = pkgs.callPackage ./pkgs/ccl-simplesnappy {};
-    };
-  };
+  hindsight = pkgs.callPackage ./pkgs/hindsight {};
   hookshot = pkgs.callPackage ./pkgs/hookshot {};
   hyprfm = pkgs.callPackage ./pkgs/hyprfm {};
   ileapp = pkgs.callPackage ./pkgs/ileapp {

@@ -26,6 +26,10 @@
       tkinter
       xmltodict
       zstandard
+      argon2-cffi
+      inflate64
+      msgpack
+      (callPackage ../heicreader {})
     ]);
 in
   stdenvNoCC.mkDerivation {
@@ -40,13 +44,6 @@ in
     ];
 
     dontBuild = true;
-
-    # The GUI looks for its assets under the working directory, which only
-    # works when it is started from a source checkout
-    postPatch = ''
-      substituteInPlace vleappGUI.py \
-        --replace-fail 'base_path = os.path.abspath(".")' 'base_path = os.path.dirname(os.path.abspath(__file__))'
-    '';
 
     desktopItems = [
       (makeDesktopItem {
@@ -65,7 +62,7 @@ in
       runHook preInstall
       mkdir -p $out/share/vleapp $out/bin
       install -Dm444 assets/icon.png $out/share/icons/hicolor/256x256/apps/vleapp.png
-      cp -r vleapp.py vleappGUI.py assets leapp_functions scripts $out/share/vleapp/
+      cp -r vleapp.py vleappGUI.py assets data leapp_functions scripts $out/share/vleapp/
       makeWrapper ${python}/bin/python $out/bin/vleapp --add-flags $out/share/vleapp/vleapp.py
       makeWrapper ${python}/bin/python $out/bin/vleapp-gui --add-flags $out/share/vleapp/vleappGUI.py
       runHook postInstall
