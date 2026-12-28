@@ -6,11 +6,11 @@
 }:
 let
   pname = "eglantine";
-  version = "daily-20261226";
+  version = "v1.2.0";
 
   src = fetchurl {
-    url = "https://github.com/Eglantine-Community/Eglantine/releases/download/daily-20261226/eglantine_daily-20261226_linux-x86_64-pgo.AppImage";
-    hash = "sha256-tyOuKZhlel/8S9IcwAUNu+v52+c5UATXPJQSCIJPbnY=";
+    url = "https://github.com/Eglantine-Community/Eglantine/releases/download/v1.2.0/eglantine_v1.2.0_linux-x86_64-pgo.AppImage";
+    hash = "sha256-JDQvJ82NGT6AkfM2IzJLfXC93NsEX9w3QSD+2KSGwdQ=";
   };
 
   contents = appimageTools.extract { inherit pname version src; };
