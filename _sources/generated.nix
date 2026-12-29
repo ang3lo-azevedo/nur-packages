@@ -242,13 +242,13 @@
   };
   eglantine = {
     pname = "eglantine";
-    version = "5e60a33f137aebff3001e67fee433ccbe235c3b6";
+    version = "c627f65fb3a63d90b5db27df540c524c05e1f86d";
     src = fetchFromGitHub {
       owner = "Djihads80";
       repo = "Eglantine";
-      rev = "5e60a33f137aebff3001e67fee433ccbe235c3b6";
+      rev = "c627f65fb3a63d90b5db27df540c524c05e1f86d";
       fetchSubmodules = false;
-      sha256 = "sha256-FeBNk100tY/acc3fl08iLWHnv9j1y2O0sXFEKHfe++k=";
+      sha256 = "sha256-lTeYyEhDXZ0F8DxNE9QJWXoSXjQ/EYGufJ7EcCO8HNg=";
     };
     date = "2026-12-28";
   };
@@ -324,10 +324,10 @@
   };
   hayabusa = {
     pname = "hayabusa";
-    version = "4.6.1";
+    version = "4.7.0";
     src = fetchurl {
-      url = "https://github.com/Yamato-Security/hayabusa/releases/download/v4.6.1/hayabusa-4.6.1-lin-x64-gnu.zip";
-      sha256 = "sha256-V4Csj9Oqgg6Bmvg3aZaWaYUQAmoOMcJ3+1ulPMu020s=";
+      url = "https://github.com/Yamato-Security/hayabusa/releases/download/v4.7.0/hayabusa-4.7.0-lin-x64-gnu.zip";
+      sha256 = "sha256-KHim/76sXjnQiFAudi5iNOku6ifzGjQ28aPqebcPCUE=";
     };
   };
   hindsight = {
