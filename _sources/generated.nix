@@ -242,15 +242,15 @@
   };
   eglantine = {
     pname = "eglantine";
-    version = "c627f65fb3a63d90b5db27df540c524c05e1f86d";
+    version = "0ec41f2503b61917f251e130cdffe7db1be8ac6d";
     src = fetchFromGitHub {
       owner = "Djihads80";
       repo = "Eglantine";
-      rev = "c627f65fb3a63d90b5db27df540c524c05e1f86d";
+      rev = "0ec41f2503b61917f251e130cdffe7db1be8ac6d";
       fetchSubmodules = false;
-      sha256 = "sha256-lTeYyEhDXZ0F8DxNE9QJWXoSXjQ/EYGufJ7EcCO8HNg=";
+      sha256 = "sha256-uGRbP6vSoBwNiKpxQY4JRa7N6r4zUdJl5b/TWEtllAc=";
     };
-    date = "2026-12-28";
+    date = "2026-12-31";
   };
   ese-database-view = {
     pname = "ese-database-view";
@@ -417,17 +417,17 @@
   };
   libesedb = {
     pname = "libesedb";
-    version = "ae30d0cacecc9acb74acd4d2c56f6a99cd0d0f78";
+    version = "8d2a4d5df7b541caa9979a81f8de40e92123349a";
     src = fetchgit {
       url = "https://github.com/libyal/libesedb.git";
-      rev = "ae30d0cacecc9acb74acd4d2c56f6a99cd0d0f78";
+      rev = "8d2a4d5df7b541caa9979a81f8de40e92123349a";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-eBtZQEUkWeIES6CfDv+7xb10PV/l8+a6Az/EHOb/tck=";
+      sha256 = "sha256-TahiE4dZren/i29JK1bPkM8YJd1r6qhGzu20uDeaGLw=";
     };
-    date = "2026-12-25";
+    date = "2027-01-01";
   };
   libfsntfs = {
     pname = "libfsntfs";

@@ -418,7 +418,7 @@
     },
     "eglantine": {
         "cargoLock": null,
-        "date": "2026-12-28",
+        "date": "2026-12-31",
         "extract": null,
         "name": "eglantine",
         "passthru": null,
@@ -430,12 +430,12 @@
             "name": null,
             "owner": "Djihads80",
             "repo": "Eglantine",
-            "rev": "c627f65fb3a63d90b5db27df540c524c05e1f86d",
-            "sha256": "sha256-lTeYyEhDXZ0F8DxNE9QJWXoSXjQ/EYGufJ7EcCO8HNg=",
+            "rev": "0ec41f2503b61917f251e130cdffe7db1be8ac6d",
+            "sha256": "sha256-uGRbP6vSoBwNiKpxQY4JRa7N6r4zUdJl5b/TWEtllAc=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "c627f65fb3a63d90b5db27df540c524c05e1f86d"
+        "version": "0ec41f2503b61917f251e130cdffe7db1be8ac6d"
     },
     "ese-database-view": {
         "cargoLock": null,
@@ -745,7 +745,7 @@
     },
     "libesedb": {
         "cargoLock": null,
-        "date": "2026-12-25",
+        "date": "2027-01-01",
         "extract": null,
         "name": "libesedb",
         "passthru": null,
@@ -755,13 +755,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "ae30d0cacecc9acb74acd4d2c56f6a99cd0d0f78",
-            "sha256": "sha256-eBtZQEUkWeIES6CfDv+7xb10PV/l8+a6Az/EHOb/tck=",
+            "rev": "8d2a4d5df7b541caa9979a81f8de40e92123349a",
+            "sha256": "sha256-TahiE4dZren/i29JK1bPkM8YJd1r6qhGzu20uDeaGLw=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://github.com/libyal/libesedb.git"
         },
-        "version": "ae30d0cacecc9acb74acd4d2c56f6a99cd0d0f78"
+        "version": "8d2a4d5df7b541caa9979a81f8de40e92123349a"
     },
     "libfsntfs": {
         "cargoLock": null,
