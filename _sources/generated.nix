@@ -417,17 +417,17 @@
   };
   libesedb = {
     pname = "libesedb";
-    version = "8d2a4d5df7b541caa9979a81f8de40e92123349a";
+    version = "57edc2fab7eea3e07b862e2de46a9c81966b7ac4";
     src = fetchgit {
       url = "https://github.com/libyal/libesedb.git";
-      rev = "8d2a4d5df7b541caa9979a81f8de40e92123349a";
+      rev = "57edc2fab7eea3e07b862e2de46a9c81966b7ac4";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-TahiE4dZren/i29JK1bPkM8YJd1r6qhGzu20uDeaGLw=";
+      sha256 = "sha256-GI0TeuEGHR9xo/p8PRrz1L0QNvbJZCgreuLu9Nw3W2o=";
     };
-    date = "2027-01-01";
+    date = "2027-01-02";
   };
   libfsntfs = {
     pname = "libfsntfs";
